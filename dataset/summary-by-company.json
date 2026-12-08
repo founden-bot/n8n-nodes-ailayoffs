@@ -1,0 +1,2373 @@
+{
+  "asOf": "Dec 8, 2026",
+  "license": "CC BY 4.0",
+  "source": "https://ailayoffs.org/api/index",
+  "companies": [
+    {
+      "company": "0G Labs",
+      "events": 1,
+      "disclosed_roles": 0,
+      "latest_date": "2026-05-05",
+      "attribution": "explicit"
+    },
+    {
+      "company": "ABN AMRO",
+      "events": 1,
+      "disclosed_roles": 0,
+      "latest_date": "2025-11-25",
+      "attribution": "mixed"
+    },
+    {
+      "company": "AMD",
+      "events": 1,
+      "disclosed_roles": 0,
+      "latest_date": "2024-11-13",
+      "attribution": "mixed"
+    },
+    {
+      "company": "APG",
+      "events": 1,
+      "disclosed_roles": 0,
+      "latest_date": "2025-12-09",
+      "attribution": "mixed"
+    },
+    {
+      "company": "ASR Nederland",
+      "events": 1,
+      "disclosed_roles": 0,
+      "latest_date": "2026-12-01",
+      "attribution": "explicit"
+    },
+    {
+      "company": "Accenture",
+      "events": 1,
+      "disclosed_roles": 0,
+      "latest_date": "2025-09-25",
+      "attribution": "mixed"
+    },
+    {
+      "company": "Acko",
+      "events": 1,
+      "disclosed_roles": 0,
+      "latest_date": "2026-04-19",
+      "attribution": "blamed"
+    },
+    {
+      "company": "Acrisure",
+      "events": 2,
+      "disclosed_roles": 0,
+      "latest_date": "2026-05-20",
+      "attribution": "mixed"
+    },
+    {
+      "company": "Aldi",
+      "events": 1,
+      "disclosed_roles": 0,
+      "latest_date": "2026-10-01",
+      "attribution": "blamed"
+    },
+    {
+      "company": "Allianz Partners",
+      "events": 1,
+      "disclosed_roles": 0,
+      "latest_date": "2026-07-07",
+      "attribution": "explicit"
+    },
+    {
+      "company": "Allstate",
+      "events": 1,
+      "disclosed_roles": 0,
+      "latest_date": "2026-11-17",
+      "attribution": "blamed"
+    },
+    {
+      "company": "Altruist",
+      "events": 1,
+      "disclosed_roles": 0,
+      "latest_date": "2025-10-21",
+      "attribution": "mixed"
+    },
+    {
+      "company": "Amazon",
+      "events": 5,
+      "disclosed_roles": 0,
+      "latest_date": "2026-07-22",
+      "attribution": "blamed"
+    },
+    {
+      "company": "Amdocs",
+      "events": 2,
+      "disclosed_roles": 0,
+      "latest_date": "2026-05-28",
+      "attribution": "mixed"
+    },
+    {
+      "company": "American Express",
+      "events": 1,
+      "disclosed_roles": 0,
+      "latest_date": "2026-10-23",
+      "attribution": "mixed"
+    },
+    {
+      "company": "Amperity",
+      "events": 1,
+      "disclosed_roles": 0,
+      "latest_date": "2026-06-25",
+      "attribution": "mixed"
+    },
+    {
+      "company": "Angi",
+      "events": 1,
+      "disclosed_roles": 0,
+      "latest_date": "2026-01-07",
+      "attribution": "mixed"
+    },
+    {
+      "company": "Anthropic",
+      "events": 1,
+      "disclosed_roles": 0,
+      "latest_date": "2026-10-16",
+      "attribution": "explicit"
+    },
+    {
+      "company": "Apple",
+      "events": 1,
+      "disclosed_roles": 0,
+      "latest_date": "2026-08-21",
+      "attribution": "blamed"
+    },
+    {
+      "company": "AppsFlyer",
+      "events": 1,
+      "disclosed_roles": 0,
+      "latest_date": "2025-02-04",
+      "attribution": "mixed"
+    },
+    {
+      "company": "Arctic Wolf",
+      "events": 1,
+      "disclosed_roles": 0,
+      "latest_date": "2026-05-06",
+      "attribution": "mixed"
+    },
+    {
+      "company": "Artlist",
+      "events": 1,
+      "disclosed_roles": 0,
+      "latest_date": "2026-06-16",
+      "attribution": "explicit"
+    },
+    {
+      "company": "Atlassian",
+      "events": 2,
+      "disclosed_roles": 0,
+      "latest_date": "2026-03-11",
+      "attribution": "mixed"
+    },
+    {
+      "company": "Aurora Labs",
+      "events": 1,
+      "disclosed_roles": 0,
+      "latest_date": "2025-01-26",
+      "attribution": "mixed"
+    },
+    {
+      "company": "Autodesk",
+      "events": 2,
+      "disclosed_roles": 0,
+      "latest_date": "2026-01-22",
+      "attribution": "mixed"
+    },
+    {
+      "company": "Axel Springer (Bild / Welt)",
+      "events": 1,
+      "disclosed_roles": 0,
+      "latest_date": "2023-06-19",
+      "attribution": "mixed"
+    },
+    {
+      "company": "Axis Bank",
+      "events": 1,
+      "disclosed_roles": 0,
+      "latest_date": "2026-09-09",
+      "attribution": "mixed"
+    },
+    {
+      "company": "Axonius",
+      "events": 1,
+      "disclosed_roles": 0,
+      "latest_date": "2026-11-09",
+      "attribution": "explicit"
+    },
+    {
+      "company": "BBC",
+      "events": 1,
+      "disclosed_roles": 0,
+      "latest_date": "2026-09-28",
+      "attribution": "blamed"
+    },
+    {
+      "company": "BILL Holdings (Bill.com)",
+      "events": 1,
+      "disclosed_roles": 0,
+      "latest_date": "2026-05-07",
+      "attribution": "mixed"
+    },
+    {
+      "company": "BMW",
+      "events": 1,
+      "disclosed_roles": 0,
+      "latest_date": "2026-09-30",
+      "attribution": "mixed"
+    },
+    {
+      "company": "BT Group",
+      "events": 2,
+      "disclosed_roles": 0,
+      "latest_date": "2025-06-16",
+      "attribution": "explicit"
+    },
+    {
+      "company": "Baker McKenzie",
+      "events": 1,
+      "disclosed_roles": 0,
+      "latest_date": "2026-02-06",
+      "attribution": "mixed"
+    },
+    {
+      "company": "Bank Leumi",
+      "events": 1,
+      "disclosed_roles": 0,
+      "latest_date": "2026-11-19",
+      "attribution": "mixed"
+    },
+    {
+      "company": "Bank of America",
+      "events": 2,
+      "disclosed_roles": 0,
+      "latest_date": "2026-10-14",
+      "attribution": "mixed"
+    },
+    {
+      "company": "Barclays",
+      "events": 1,
+      "disclosed_roles": 0,
+      "latest_date": "2026-10-22",
+      "attribution": "mixed"
+    },
+    {
+      "company": "BenchSci",
+      "events": 3,
+      "disclosed_roles": 0,
+      "latest_date": "2026-05-27",
+      "attribution": "explicit"
+    },
+    {
+      "company": "Bendigo and Adelaide Bank",
+      "events": 1,
+      "disclosed_roles": 0,
+      "latest_date": "2026-04-09",
+      "attribution": "blamed"
+    },
+    {
+      "company": "Bentley Systems",
+      "events": 1,
+      "disclosed_roles": 0,
+      "latest_date": "2024-02-27",
+      "attribution": "mixed"
+    },
+    {
+      "company": "Better.com",
+      "events": 1,
+      "disclosed_roles": 0,
+      "latest_date": "2026-10-27",
+      "attribution": "mixed"
+    },
+    {
+      "company": "BigID",
+      "events": 1,
+      "disclosed_roles": 0,
+      "latest_date": "2026-05-26",
+      "attribution": "explicit"
+    },
+    {
+      "company": "Bird (MessageBird)",
+      "events": 3,
+      "disclosed_roles": 0,
+      "latest_date": "2026-05-11",
+      "attribution": "mixed"
+    },
+    {
+      "company": "BitGo",
+      "events": 1,
+      "disclosed_roles": 0,
+      "latest_date": "2026-06-25",
+      "attribution": "mixed"
+    },
+    {
+      "company": "Block (Square)",
+      "events": 2,
+      "disclosed_roles": 0,
+      "latest_date": "2026-11-05",
+      "attribution": "mixed"
+    },
+    {
+      "company": "Bolt Financial",
+      "events": 1,
+      "disclosed_roles": 0,
+      "latest_date": "2026-04-05",
+      "attribution": "mixed"
+    },
+    {
+      "company": "Booksy",
+      "events": 1,
+      "disclosed_roles": 0,
+      "latest_date": "2026-09-10",
+      "attribution": "mixed"
+    },
+    {
+      "company": "Boozt",
+      "events": 1,
+      "disclosed_roles": 0,
+      "latest_date": "2025-01-13",
+      "attribution": "mixed"
+    },
+    {
+      "company": "Bragg Gaming Group",
+      "events": 2,
+      "disclosed_roles": 0,
+      "latest_date": "2026-07-09",
+      "attribution": "mixed"
+    },
+    {
+      "company": "British American Tobacco",
+      "events": 1,
+      "disclosed_roles": 0,
+      "latest_date": "2026-06-29",
+      "attribution": "mixed"
+    },
+    {
+      "company": "British Land",
+      "events": 1,
+      "disclosed_roles": 0,
+      "latest_date": "2026-11-18",
+      "attribution": "mixed"
+    },
+    {
+      "company": "Business Insider",
+      "events": 2,
+      "disclosed_roles": 0,
+      "latest_date": "2026-12-02",
+      "attribution": "mixed"
+    },
+    {
+      "company": "C.H. Robinson Worldwide",
+      "events": 1,
+      "disclosed_roles": 0,
+      "latest_date": "2025-08-01",
+      "attribution": "mixed"
+    },
+    {
+      "company": "CDW Corporation",
+      "events": 1,
+      "disclosed_roles": 0,
+      "latest_date": "2026-07-16",
+      "attribution": "mixed"
+    },
+    {
+      "company": "CWT Italia (Carlson Wagonlit Travel)",
+      "events": 1,
+      "disclosed_roles": 0,
+      "latest_date": "2026-10-05",
+      "attribution": "blamed"
+    },
+    {
+      "company": "Canva",
+      "events": 2,
+      "disclosed_roles": 0,
+      "latest_date": "2026-11-03",
+      "attribution": "mixed"
+    },
+    {
+      "company": "Capgemini",
+      "events": 2,
+      "disclosed_roles": 0,
+      "latest_date": "2026-04-10",
+      "attribution": "blamed"
+    },
+    {
+      "company": "Cellebrite",
+      "events": 1,
+      "disclosed_roles": 0,
+      "latest_date": "2026-11-16",
+      "attribution": "mixed"
+    },
+    {
+      "company": "Centene",
+      "events": 1,
+      "disclosed_roles": 0,
+      "latest_date": "2026-06-15",
+      "attribution": "mixed"
+    },
+    {
+      "company": "Centrica",
+      "events": 1,
+      "disclosed_roles": 0,
+      "latest_date": "2026-07-23",
+      "attribution": "mixed"
+    },
+    {
+      "company": "Chegg",
+      "events": 5,
+      "disclosed_roles": 0,
+      "latest_date": "2025-10-27",
+      "attribution": "mixed"
+    },
+    {
+      "company": "Chime",
+      "events": 1,
+      "disclosed_roles": 0,
+      "latest_date": "2026-07-31",
+      "attribution": "mixed"
+    },
+    {
+      "company": "Cigna",
+      "events": 1,
+      "disclosed_roles": 0,
+      "latest_date": "2026-11-02",
+      "attribution": "mixed"
+    },
+    {
+      "company": "Cisco",
+      "events": 2,
+      "disclosed_roles": 0,
+      "latest_date": "2026-05-13",
+      "attribution": "mixed"
+    },
+    {
+      "company": "Citigroup",
+      "events": 2,
+      "disclosed_roles": 0,
+      "latest_date": "2026-10-13",
+      "attribution": "mixed"
+    },
+    {
+      "company": "ClickUp",
+      "events": 1,
+      "disclosed_roles": 0,
+      "latest_date": "2026-05-21",
+      "attribution": "explicit"
+    },
+    {
+      "company": "Clickout Media",
+      "events": 1,
+      "disclosed_roles": 0,
+      "latest_date": "2026-10-26",
+      "attribution": "blamed"
+    },
+    {
+      "company": "Clifford Chance",
+      "events": 1,
+      "disclosed_roles": 0,
+      "latest_date": "2025-11-21",
+      "attribution": "blamed"
+    },
+    {
+      "company": "Cloudflare",
+      "events": 1,
+      "disclosed_roles": 0,
+      "latest_date": "2026-05-07",
+      "attribution": "explicit"
+    },
+    {
+      "company": "Cognizant",
+      "events": 1,
+      "disclosed_roles": 0,
+      "latest_date": "2026-04-29",
+      "attribution": "mixed"
+    },
+    {
+      "company": "Coinbase",
+      "events": 1,
+      "disclosed_roles": 0,
+      "latest_date": "2026-05-05",
+      "attribution": "mixed"
+    },
+    {
+      "company": "Coles",
+      "events": 1,
+      "disclosed_roles": 0,
+      "latest_date": "2026-08-06",
+      "attribution": "mixed"
+    },
+    {
+      "company": "Comcast",
+      "events": 1,
+      "disclosed_roles": 0,
+      "latest_date": "2026-10-21",
+      "attribution": "blamed"
+    },
+    {
+      "company": "Commerce.com (BigCommerce)",
+      "events": 1,
+      "disclosed_roles": 0,
+      "latest_date": "2026-09-10",
+      "attribution": "mixed"
+    },
+    {
+      "company": "Commerzbank",
+      "events": 1,
+      "disclosed_roles": 0,
+      "latest_date": "2026-05-08",
+      "attribution": "mixed"
+    },
+    {
+      "company": "Commonwealth Bank",
+      "events": 2,
+      "disclosed_roles": 0,
+      "latest_date": "2026-07-28",
+      "attribution": "blamed"
+    },
+    {
+      "company": "CoxHealth",
+      "events": 1,
+      "disclosed_roles": 0,
+      "latest_date": "2026-06-12",
+      "attribution": "blamed"
+    },
+    {
+      "company": "CrowdStrike",
+      "events": 1,
+      "disclosed_roles": 0,
+      "latest_date": "2025-05-06",
+      "attribution": "mixed"
+    },
+    {
+      "company": "Crypto.com",
+      "events": 1,
+      "disclosed_roles": 0,
+      "latest_date": "2026-03-19",
+      "attribution": "explicit"
+    },
+    {
+      "company": "Cubic3",
+      "events": 1,
+      "disclosed_roles": 0,
+      "latest_date": "2026-08-28",
+      "attribution": "blamed"
+    },
+    {
+      "company": "Culture Amp",
+      "events": 1,
+      "disclosed_roles": 0,
+      "latest_date": "2025-11-18",
+      "attribution": "mixed"
+    },
+    {
+      "company": "D'Ieteren Automotive",
+      "events": 1,
+      "disclosed_roles": 0,
+      "latest_date": "2026-09-03",
+      "attribution": "mixed"
+    },
+    {
+      "company": "DBS Bank",
+      "events": 1,
+      "disclosed_roles": 0,
+      "latest_date": "2025-02-24",
+      "attribution": "explicit"
+    },
+    {
+      "company": "DNB",
+      "events": 1,
+      "disclosed_roles": 0,
+      "latest_date": "2026-10-06",
+      "attribution": "mixed"
+    },
+    {
+      "company": "Danske Bank",
+      "events": 2,
+      "disclosed_roles": 0,
+      "latest_date": "2026-09-21",
+      "attribution": "mixed"
+    },
+    {
+      "company": "Darrow",
+      "events": 1,
+      "disclosed_roles": 0,
+      "latest_date": "2026-07-07",
+      "attribution": "mixed"
+    },
+    {
+      "company": "DeepL",
+      "events": 1,
+      "disclosed_roles": 0,
+      "latest_date": "2026-05-07",
+      "attribution": "explicit"
+    },
+    {
+      "company": "Deepwatch",
+      "events": 1,
+      "disclosed_roles": 0,
+      "latest_date": "2025-11-12",
+      "attribution": "mixed"
+    },
+    {
+      "company": "Dell Technologies",
+      "events": 1,
+      "disclosed_roles": 0,
+      "latest_date": "2026-03-16",
+      "attribution": "blamed"
+    },
+    {
+      "company": "Disney",
+      "events": 2,
+      "disclosed_roles": 0,
+      "latest_date": "2026-09-29",
+      "attribution": "blamed"
+    },
+    {
+      "company": "Domestika",
+      "events": 1,
+      "disclosed_roles": 0,
+      "latest_date": "2023-02-22",
+      "attribution": "blamed"
+    },
+    {
+      "company": "Dow Inc.",
+      "events": 1,
+      "disclosed_roles": 0,
+      "latest_date": "2026-01-29",
+      "attribution": "mixed"
+    },
+    {
+      "company": "Dropbox",
+      "events": 2,
+      "disclosed_roles": 0,
+      "latest_date": "2024-10-30",
+      "attribution": "blamed"
+    },
+    {
+      "company": "Dukaan",
+      "events": 1,
+      "disclosed_roles": 0,
+      "latest_date": "2023-07-10",
+      "attribution": "mixed"
+    },
+    {
+      "company": "Dune",
+      "events": 1,
+      "disclosed_roles": 0,
+      "latest_date": "2026-05-14",
+      "attribution": "mixed"
+    },
+    {
+      "company": "Duolingo",
+      "events": 2,
+      "disclosed_roles": 0,
+      "latest_date": "2025-04-28",
+      "attribution": "explicit"
+    },
+    {
+      "company": "Dutch central government (Rijksoverheid)",
+      "events": 1,
+      "disclosed_roles": 0,
+      "latest_date": "2026-10-26",
+      "attribution": "mixed"
+    },
+    {
+      "company": "E.W. Scripps",
+      "events": 2,
+      "disclosed_roles": 0,
+      "latest_date": "2026-10-27",
+      "attribution": "mixed"
+    },
+    {
+      "company": "EBRA",
+      "events": 1,
+      "disclosed_roles": 0,
+      "latest_date": "2026-06-22",
+      "attribution": "mixed"
+    },
+    {
+      "company": "ERGO",
+      "events": 1,
+      "disclosed_roles": 0,
+      "latest_date": "2026-02-17",
+      "attribution": "mixed"
+    },
+    {
+      "company": "EXL Service",
+      "events": 1,
+      "disclosed_roles": 0,
+      "latest_date": "2024-04-04",
+      "attribution": "mixed"
+    },
+    {
+      "company": "Ecolab",
+      "events": 1,
+      "disclosed_roles": 0,
+      "latest_date": "2026-02-10",
+      "attribution": "mixed"
+    },
+    {
+      "company": "Elastic N.V.",
+      "events": 1,
+      "disclosed_roles": 0,
+      "latest_date": "2026-06-23",
+      "attribution": "mixed"
+    },
+    {
+      "company": "Elementor",
+      "events": 1,
+      "disclosed_roles": 0,
+      "latest_date": "2026-06-29",
+      "attribution": "mixed"
+    },
+    {
+      "company": "Elevance Health",
+      "events": 1,
+      "disclosed_roles": 0,
+      "latest_date": "2026-04-22",
+      "attribution": "mixed"
+    },
+    {
+      "company": "Enphase Energy",
+      "events": 2,
+      "disclosed_roles": 0,
+      "latest_date": "2026-11-20",
+      "attribution": "mixed"
+    },
+    {
+      "company": "Envato",
+      "events": 1,
+      "disclosed_roles": 0,
+      "latest_date": "2026-03-04",
+      "attribution": "mixed"
+    },
+    {
+      "company": "Epidemic Sound",
+      "events": 1,
+      "disclosed_roles": 0,
+      "latest_date": "2026-04-21",
+      "attribution": "mixed"
+    },
+    {
+      "company": "Ericsson",
+      "events": 2,
+      "disclosed_roles": 0,
+      "latest_date": "2026-01-15",
+      "attribution": "blamed"
+    },
+    {
+      "company": "F-Secure",
+      "events": 1,
+      "disclosed_roles": 0,
+      "latest_date": "2026-10-01",
+      "attribution": "mixed"
+    },
+    {
+      "company": "FICO (Fair Isaac)",
+      "events": 1,
+      "disclosed_roles": 0,
+      "latest_date": "2026-10-06",
+      "attribution": "mixed"
+    },
+    {
+      "company": "Fi Money",
+      "events": 1,
+      "disclosed_roles": 0,
+      "latest_date": "2026-02-06",
+      "attribution": "mixed"
+    },
+    {
+      "company": "Firebolt",
+      "events": 1,
+      "disclosed_roles": 0,
+      "latest_date": "2026-02-20",
+      "attribution": "blamed"
+    },
+    {
+      "company": "Fiserv",
+      "events": 1,
+      "disclosed_roles": 0,
+      "latest_date": "2026-11-03",
+      "attribution": "mixed"
+    },
+    {
+      "company": "Five9",
+      "events": 1,
+      "disclosed_roles": 0,
+      "latest_date": "2025-04-03",
+      "attribution": "mixed"
+    },
+    {
+      "company": "Fiverr",
+      "events": 1,
+      "disclosed_roles": 0,
+      "latest_date": "2025-09-15",
+      "attribution": "explicit"
+    },
+    {
+      "company": "Foretellix",
+      "events": 1,
+      "disclosed_roles": 0,
+      "latest_date": "2026-01-08",
+      "attribution": "mixed"
+    },
+    {
+      "company": "Fortnox",
+      "events": 1,
+      "disclosed_roles": 0,
+      "latest_date": "2026-11-16",
+      "attribution": "mixed"
+    },
+    {
+      "company": "Freight Technologies (Fr8Tech)",
+      "events": 2,
+      "disclosed_roles": 0,
+      "latest_date": "2026-07-15",
+      "attribution": "mixed"
+    },
+    {
+      "company": "Freshworks",
+      "events": 2,
+      "disclosed_roles": 0,
+      "latest_date": "2026-05-05",
+      "attribution": "mixed"
+    },
+    {
+      "company": "Future plc",
+      "events": 1,
+      "disclosed_roles": 0,
+      "latest_date": "2026-09-30",
+      "attribution": "blamed"
+    },
+    {
+      "company": "GB News",
+      "events": 1,
+      "disclosed_roles": 0,
+      "latest_date": "2026-07-06",
+      "attribution": "blamed"
+    },
+    {
+      "company": "GSK",
+      "events": 2,
+      "disclosed_roles": 0,
+      "latest_date": "2026-10-14",
+      "attribution": "mixed"
+    },
+    {
+      "company": "Gainsight",
+      "events": 1,
+      "disclosed_roles": 0,
+      "latest_date": "2026-11-12",
+      "attribution": "mixed"
+    },
+    {
+      "company": "Galapagos Capital",
+      "events": 1,
+      "disclosed_roles": 0,
+      "latest_date": "2026-11-06",
+      "attribution": "blamed"
+    },
+    {
+      "company": "Gambling.com Group",
+      "events": 1,
+      "disclosed_roles": 0,
+      "latest_date": "2026-05-14",
+      "attribution": "explicit"
+    },
+    {
+      "company": "Gannett (USA Today Network)",
+      "events": 1,
+      "disclosed_roles": 0,
+      "latest_date": "2025-07-31",
+      "attribution": "mixed"
+    },
+    {
+      "company": "Gemini",
+      "events": 1,
+      "disclosed_roles": 0,
+      "latest_date": "2026-02-05",
+      "attribution": "mixed"
+    },
+    {
+      "company": "General Motors",
+      "events": 1,
+      "disclosed_roles": 0,
+      "latest_date": "2026-05-11",
+      "attribution": "blamed"
+    },
+    {
+      "company": "Generali Deutschland",
+      "events": 1,
+      "disclosed_roles": 0,
+      "latest_date": "2026-10-23",
+      "attribution": "mixed"
+    },
+    {
+      "company": "GeoComply",
+      "events": 1,
+      "disclosed_roles": 0,
+      "latest_date": "2026-04-17",
+      "attribution": "mixed"
+    },
+    {
+      "company": "GitLab",
+      "events": 1,
+      "disclosed_roles": 0,
+      "latest_date": "2026-06-03",
+      "attribution": "mixed"
+    },
+    {
+      "company": "Gizmodo en Espa\u00f1ol",
+      "events": 1,
+      "disclosed_roles": 0,
+      "latest_date": "2023-08-29",
+      "attribution": "explicit"
+    },
+    {
+      "company": "Gjensidige",
+      "events": 1,
+      "disclosed_roles": 0,
+      "latest_date": "2026-10-28",
+      "attribution": "mixed"
+    },
+    {
+      "company": "GoKwik",
+      "events": 1,
+      "disclosed_roles": 0,
+      "latest_date": "2026-07-11",
+      "attribution": "blamed"
+    },
+    {
+      "company": "Goldman Sachs",
+      "events": 1,
+      "disclosed_roles": 0,
+      "latest_date": "2025-10-14",
+      "attribution": "explicit"
+    },
+    {
+      "company": "Google",
+      "events": 5,
+      "disclosed_roles": 0,
+      "latest_date": "2026-06-04",
+      "attribution": "blamed"
+    },
+    {
+      "company": "Government of Canada",
+      "events": 1,
+      "disclosed_roles": 0,
+      "latest_date": "2025-11-04",
+      "attribution": "mixed"
+    },
+    {
+      "company": "Groupe SEB",
+      "events": 1,
+      "disclosed_roles": 0,
+      "latest_date": "2026-02-25",
+      "attribution": "mixed"
+    },
+    {
+      "company": "Groupon",
+      "events": 1,
+      "disclosed_roles": 0,
+      "latest_date": "2026-05-21",
+      "attribution": "mixed"
+    },
+    {
+      "company": "Guesty",
+      "events": 1,
+      "disclosed_roles": 0,
+      "latest_date": "2026-05-13",
+      "attribution": "mixed"
+    },
+    {
+      "company": "HDFC Bank",
+      "events": 2,
+      "disclosed_roles": 0,
+      "latest_date": "2026-10-17",
+      "attribution": "mixed"
+    },
+    {
+      "company": "HP Inc.",
+      "events": 1,
+      "disclosed_roles": 0,
+      "latest_date": "2025-11-25",
+      "attribution": "mixed"
+    },
+    {
+      "company": "HSBC",
+      "events": 1,
+      "disclosed_roles": 0,
+      "latest_date": "2026-10-07",
+      "attribution": "blamed"
+    },
+    {
+      "company": "Handshake",
+      "events": 1,
+      "disclosed_roles": 0,
+      "latest_date": "2025-10-14",
+      "attribution": "mixed"
+    },
+    {
+      "company": "Heineken",
+      "events": 1,
+      "disclosed_roles": 0,
+      "latest_date": "2026-02-11",
+      "attribution": "mixed"
+    },
+    {
+      "company": "HoneyBook",
+      "events": 1,
+      "disclosed_roles": 0,
+      "latest_date": "2026-10-08",
+      "attribution": "mixed"
+    },
+    {
+      "company": "HubSpot",
+      "events": 1,
+      "disclosed_roles": 0,
+      "latest_date": "2026-10-06",
+      "attribution": "mixed"
+    },
+    {
+      "company": "IAC / People Inc.",
+      "events": 1,
+      "disclosed_roles": 0,
+      "latest_date": "2026-04-28",
+      "attribution": "blamed"
+    },
+    {
+      "company": "IBM",
+      "events": 5,
+      "disclosed_roles": 0,
+      "latest_date": "2026-01-27",
+      "attribution": "blamed"
+    },
+    {
+      "company": "ING",
+      "events": 2,
+      "disclosed_roles": 0,
+      "latest_date": "2026-03-18",
+      "attribution": "mixed"
+    },
+    {
+      "company": "IONOS",
+      "events": 1,
+      "disclosed_roles": 0,
+      "latest_date": "2026-09-10",
+      "attribution": "mixed"
+    },
+    {
+      "company": "ITA Airways",
+      "events": 1,
+      "disclosed_roles": 0,
+      "latest_date": "2026-10-29",
+      "attribution": "mixed"
+    },
+    {
+      "company": "Imperial Brands",
+      "events": 1,
+      "disclosed_roles": 0,
+      "latest_date": "2026-11-17",
+      "attribution": "mixed"
+    },
+    {
+      "company": "Infopro Digital",
+      "events": 1,
+      "disclosed_roles": 0,
+      "latest_date": "2026-05-04",
+      "attribution": "explicit"
+    },
+    {
+      "company": "Innovaccer",
+      "events": 1,
+      "disclosed_roles": 0,
+      "latest_date": "2026-05-15",
+      "attribution": "blamed"
+    },
+    {
+      "company": "Intel",
+      "events": 1,
+      "disclosed_roles": 0,
+      "latest_date": "2025-06-20",
+      "attribution": "mixed"
+    },
+    {
+      "company": "Interview Kickstart",
+      "events": 1,
+      "disclosed_roles": 0,
+      "latest_date": "2026-05-29",
+      "attribution": "blamed"
+    },
+    {
+      "company": "Intesa Sanpaolo",
+      "events": 2,
+      "disclosed_roles": 0,
+      "latest_date": "2026-02-02",
+      "attribution": "mixed"
+    },
+    {
+      "company": "Intuit",
+      "events": 2,
+      "disclosed_roles": 0,
+      "latest_date": "2026-05-20",
+      "attribution": "mixed"
+    },
+    {
+      "company": "InvestCloud",
+      "events": 1,
+      "disclosed_roles": 0,
+      "latest_date": "2026-03-09",
+      "attribution": "mixed"
+    },
+    {
+      "company": "JPMorgan Chase",
+      "events": 2,
+      "disclosed_roles": 0,
+      "latest_date": "2026-07-14",
+      "attribution": "explicit"
+    },
+    {
+      "company": "Jamf",
+      "events": 1,
+      "disclosed_roles": 0,
+      "latest_date": "2025-07-15",
+      "attribution": "mixed"
+    },
+    {
+      "company": "JetBrains",
+      "events": 1,
+      "disclosed_roles": 0,
+      "latest_date": "2026-12-01",
+      "attribution": "mixed"
+    },
+    {
+      "company": "Jumia",
+      "events": 1,
+      "disclosed_roles": 0,
+      "latest_date": "2026-05-07",
+      "attribution": "mixed"
+    },
+    {
+      "company": "Just Eat Takeaway",
+      "events": 1,
+      "disclosed_roles": 0,
+      "latest_date": "2025-09-24",
+      "attribution": "mixed"
+    },
+    {
+      "company": "KLM",
+      "events": 1,
+      "disclosed_roles": 0,
+      "latest_date": "2026-10-12",
+      "attribution": "blamed"
+    },
+    {
+      "company": "KPMG",
+      "events": 2,
+      "disclosed_roles": 0,
+      "latest_date": "2026-08-24",
+      "attribution": "mixed"
+    },
+    {
+      "company": "Keywords Studios",
+      "events": 1,
+      "disclosed_roles": 0,
+      "latest_date": "2024-06-27",
+      "attribution": "blamed"
+    },
+    {
+      "company": "Klarna",
+      "events": 3,
+      "disclosed_roles": 0,
+      "latest_date": "2025-06-04",
+      "attribution": "explicit"
+    },
+    {
+      "company": "Kleine Zeitung (Styria Media Group)",
+      "events": 1,
+      "disclosed_roles": 0,
+      "latest_date": "2024-07-12",
+      "attribution": "mixed"
+    },
+    {
+      "company": "Klue",
+      "events": 1,
+      "disclosed_roles": 0,
+      "latest_date": "2025-06-20",
+      "attribution": "mixed"
+    },
+    {
+      "company": "Konecta",
+      "events": 1,
+      "disclosed_roles": 0,
+      "latest_date": "2026-09-11",
+      "attribution": "blamed"
+    },
+    {
+      "company": "Kraken",
+      "events": 1,
+      "disclosed_roles": 0,
+      "latest_date": "2026-05-15",
+      "attribution": "blamed"
+    },
+    {
+      "company": "Kroger",
+      "events": 1,
+      "disclosed_roles": 0,
+      "latest_date": "2026-10-12",
+      "attribution": "mixed"
+    },
+    {
+      "company": "LSports",
+      "events": 1,
+      "disclosed_roles": 0,
+      "latest_date": "2026-05-06",
+      "attribution": "mixed"
+    },
+    {
+      "company": "Lao Gan Ma",
+      "events": 1,
+      "disclosed_roles": 0,
+      "latest_date": "2026-10-15",
+      "attribution": "explicit"
+    },
+    {
+      "company": "Latch, Inc. (DOOR)",
+      "events": 1,
+      "disclosed_roles": 0,
+      "latest_date": "2026-08-03",
+      "attribution": "mixed"
+    },
+    {
+      "company": "LegalZoom",
+      "events": 1,
+      "disclosed_roles": 0,
+      "latest_date": "2026-08-05",
+      "attribution": "mixed"
+    },
+    {
+      "company": "Life360",
+      "events": 1,
+      "disclosed_roles": 0,
+      "latest_date": "2026-04-10",
+      "attribution": "mixed"
+    },
+    {
+      "company": "Lightricks",
+      "events": 2,
+      "disclosed_roles": 0,
+      "latest_date": "2026-06-01",
+      "attribution": "mixed"
+    },
+    {
+      "company": "Lightspeed Commerce",
+      "events": 1,
+      "disclosed_roles": 0,
+      "latest_date": "2026-07-30",
+      "attribution": "mixed"
+    },
+    {
+      "company": "Livspace",
+      "events": 1,
+      "disclosed_roles": 0,
+      "latest_date": "2026-02-20",
+      "attribution": "explicit"
+    },
+    {
+      "company": "Lookiero",
+      "events": 1,
+      "disclosed_roles": 0,
+      "latest_date": "2026-10-16",
+      "attribution": "mixed"
+    },
+    {
+      "company": "Ludeo",
+      "events": 1,
+      "disclosed_roles": 0,
+      "latest_date": "2025-10-20",
+      "attribution": "mixed"
+    },
+    {
+      "company": "Lufthansa Group",
+      "events": 1,
+      "disclosed_roles": 0,
+      "latest_date": "2025-09-29",
+      "attribution": "mixed"
+    },
+    {
+      "company": "MARA Holdings",
+      "events": 1,
+      "disclosed_roles": 0,
+      "latest_date": "2026-04-02",
+      "attribution": "mixed"
+    },
+    {
+      "company": "MRI Software",
+      "events": 1,
+      "disclosed_roles": 0,
+      "latest_date": "2026-05-11",
+      "attribution": "mixed"
+    },
+    {
+      "company": "MasterD (Davante)",
+      "events": 1,
+      "disclosed_roles": 0,
+      "latest_date": "2026-10-19",
+      "attribution": "blamed"
+    },
+    {
+      "company": "McClatchy",
+      "events": 1,
+      "disclosed_roles": 0,
+      "latest_date": "2026-09-10",
+      "attribution": "blamed"
+    },
+    {
+      "company": "McKinsey & Company",
+      "events": 1,
+      "disclosed_roles": 0,
+      "latest_date": "2025-11-26",
+      "attribution": "mixed"
+    },
+    {
+      "company": "MercadoLibre",
+      "events": 1,
+      "disclosed_roles": 0,
+      "latest_date": "2026-01-08",
+      "attribution": "blamed"
+    },
+    {
+      "company": "Meta",
+      "events": 3,
+      "disclosed_roles": 0,
+      "latest_date": "2026-05-20",
+      "attribution": "mixed"
+    },
+    {
+      "company": "Mews",
+      "events": 1,
+      "disclosed_roles": 0,
+      "latest_date": "2026-07-07",
+      "attribution": "explicit"
+    },
+    {
+      "company": "Microsoft",
+      "events": 4,
+      "disclosed_roles": 0,
+      "latest_date": "2026-10-26",
+      "attribution": "mixed"
+    },
+    {
+      "company": "Monte Carlo",
+      "events": 1,
+      "disclosed_roles": 0,
+      "latest_date": "2026-03-25",
+      "attribution": "explicit"
+    },
+    {
+      "company": "Morgan Stanley",
+      "events": 1,
+      "disclosed_roles": 0,
+      "latest_date": "2025-03-18",
+      "attribution": "blamed"
+    },
+    {
+      "company": "N-able",
+      "events": 1,
+      "disclosed_roles": 0,
+      "latest_date": "2026-08-10",
+      "attribution": "mixed"
+    },
+    {
+      "company": "NICE",
+      "events": 1,
+      "disclosed_roles": 0,
+      "latest_date": "2026-11-03",
+      "attribution": "mixed"
+    },
+    {
+      "company": "NIQ (NielsenIQ)",
+      "events": 1,
+      "disclosed_roles": 0,
+      "latest_date": "2026-02-27",
+      "attribution": "mixed"
+    },
+    {
+      "company": "NatWest",
+      "events": 1,
+      "disclosed_roles": 0,
+      "latest_date": "2026-10-30",
+      "attribution": "blamed"
+    },
+    {
+      "company": "National Australia Bank",
+      "events": 1,
+      "disclosed_roles": 0,
+      "latest_date": "2026-10-20",
+      "attribution": "blamed"
+    },
+    {
+      "company": "Neighborhood Intelligence (Bed Bath & Beyond)",
+      "events": 1,
+      "disclosed_roles": 0,
+      "latest_date": "2026-04-27",
+      "attribution": "mixed"
+    },
+    {
+      "company": "Netskope",
+      "events": 1,
+      "disclosed_roles": 0,
+      "latest_date": "2026-09-02",
+      "attribution": "mixed"
+    },
+    {
+      "company": "Nielsen",
+      "events": 1,
+      "disclosed_roles": 0,
+      "latest_date": "2026-04-01",
+      "attribution": "blamed"
+    },
+    {
+      "company": "Nine Entertainment",
+      "events": 2,
+      "disclosed_roles": 0,
+      "latest_date": "2026-11-17",
+      "attribution": "mixed"
+    },
+    {
+      "company": "Nordea",
+      "events": 1,
+      "disclosed_roles": 0,
+      "latest_date": "2026-03-17",
+      "attribution": "mixed"
+    },
+    {
+      "company": "Nubank",
+      "events": 1,
+      "disclosed_roles": 0,
+      "latest_date": "2026-11-05",
+      "attribution": "blamed"
+    },
+    {
+      "company": "O2 Telef\u00f3nica",
+      "events": 1,
+      "disclosed_roles": 0,
+      "latest_date": "2026-07-09",
+      "attribution": "mixed"
+    },
+    {
+      "company": "Ocado",
+      "events": 2,
+      "disclosed_roles": 0,
+      "latest_date": "2026-02-26",
+      "attribution": "mixed"
+    },
+    {
+      "company": "On The Beach",
+      "events": 1,
+      "disclosed_roles": 0,
+      "latest_date": "2026-03-26",
+      "attribution": "blamed"
+    },
+    {
+      "company": "Onclusive",
+      "events": 1,
+      "disclosed_roles": 0,
+      "latest_date": "2023-09-05",
+      "attribution": "mixed"
+    },
+    {
+      "company": "One Zero",
+      "events": 1,
+      "disclosed_roles": 0,
+      "latest_date": "2026-10-11",
+      "attribution": "mixed"
+    },
+    {
+      "company": "OpenText",
+      "events": 1,
+      "disclosed_roles": 0,
+      "latest_date": "2025-04-30",
+      "attribution": "mixed"
+    },
+    {
+      "company": "Opendoor",
+      "events": 1,
+      "disclosed_roles": 0,
+      "latest_date": "2026-06-10",
+      "attribution": "mixed"
+    },
+    {
+      "company": "Optimove",
+      "events": 1,
+      "disclosed_roles": 0,
+      "latest_date": "2026-06-16",
+      "attribution": "mixed"
+    },
+    {
+      "company": "Oracle",
+      "events": 2,
+      "disclosed_roles": 0,
+      "latest_date": "2026-09-14",
+      "attribution": "mixed"
+    },
+    {
+      "company": "Ouest-France",
+      "events": 1,
+      "disclosed_roles": 0,
+      "latest_date": "2026-09-16",
+      "attribution": "blamed"
+    },
+    {
+      "company": "PagerDuty, Inc.",
+      "events": 1,
+      "disclosed_roles": 0,
+      "latest_date": "2026-08-26",
+      "attribution": "mixed"
+    },
+    {
+      "company": "Papaya Gaming",
+      "events": 1,
+      "disclosed_roles": 0,
+      "latest_date": "2026-07-26",
+      "attribution": "mixed"
+    },
+    {
+      "company": "Paramount Skydance",
+      "events": 1,
+      "disclosed_roles": 0,
+      "latest_date": "2026-11-09",
+      "attribution": "mixed"
+    },
+    {
+      "company": "Patreon",
+      "events": 1,
+      "disclosed_roles": 0,
+      "latest_date": "2026-07-23",
+      "attribution": "blamed"
+    },
+    {
+      "company": "PayPal",
+      "events": 1,
+      "disclosed_roles": 0,
+      "latest_date": "2026-05-05",
+      "attribution": "mixed"
+    },
+    {
+      "company": "Paycom Software",
+      "events": 1,
+      "disclosed_roles": 0,
+      "latest_date": "2025-10-01",
+      "attribution": "explicit"
+    },
+    {
+      "company": "Paytm",
+      "events": 2,
+      "disclosed_roles": 0,
+      "latest_date": "2024-05-22",
+      "attribution": "mixed"
+    },
+    {
+      "company": "Pendo",
+      "events": 1,
+      "disclosed_roles": 0,
+      "latest_date": "2026-04-07",
+      "attribution": "mixed"
+    },
+    {
+      "company": "Pennymac",
+      "events": 1,
+      "disclosed_roles": 0,
+      "latest_date": "2026-10-29",
+      "attribution": "mixed"
+    },
+    {
+      "company": "Pentera",
+      "events": 2,
+      "disclosed_roles": 0,
+      "latest_date": "2026-08-17",
+      "attribution": "mixed"
+    },
+    {
+      "company": "Pfizer",
+      "events": 1,
+      "disclosed_roles": 0,
+      "latest_date": "2025-04-29",
+      "attribution": "mixed"
+    },
+    {
+      "company": "PhonePe",
+      "events": 1,
+      "disclosed_roles": 0,
+      "latest_date": "2024-10-21",
+      "attribution": "explicit"
+    },
+    {
+      "company": "PhysicsWallah",
+      "events": 1,
+      "disclosed_roles": 0,
+      "latest_date": "2026-11-04",
+      "attribution": "explicit"
+    },
+    {
+      "company": "Pinterest",
+      "events": 1,
+      "disclosed_roles": 0,
+      "latest_date": "2026-01-26",
+      "attribution": "mixed"
+    },
+    {
+      "company": "Pipedrive",
+      "events": 1,
+      "disclosed_roles": 0,
+      "latest_date": "2026-10-29",
+      "attribution": "mixed"
+    },
+    {
+      "company": "Playtika Holding Corp.",
+      "events": 2,
+      "disclosed_roles": 0,
+      "latest_date": "2026-12-02",
+      "attribution": "mixed"
+    },
+    {
+      "company": "Procter & Gamble",
+      "events": 1,
+      "disclosed_roles": 0,
+      "latest_date": "2025-06-05",
+      "attribution": "blamed"
+    },
+    {
+      "company": "Productboard",
+      "events": 1,
+      "disclosed_roles": 0,
+      "latest_date": "2026-04-15",
+      "attribution": "mixed"
+    },
+    {
+      "company": "Proximus",
+      "events": 1,
+      "disclosed_roles": 0,
+      "latest_date": "2026-02-27",
+      "attribution": "mixed"
+    },
+    {
+      "company": "Qantas",
+      "events": 1,
+      "disclosed_roles": 0,
+      "latest_date": "2026-11-09",
+      "attribution": "mixed"
+    },
+    {
+      "company": "Rabobank",
+      "events": 1,
+      "disclosed_roles": 0,
+      "latest_date": "2026-09-11",
+      "attribution": "mixed"
+    },
+    {
+      "company": "Rackspace Technology",
+      "events": 1,
+      "disclosed_roles": 0,
+      "latest_date": "2026-06-10",
+      "attribution": "mixed"
+    },
+    {
+      "company": "Radio Krak\u00f3w",
+      "events": 1,
+      "disclosed_roles": 0,
+      "latest_date": "2024-10-22",
+      "attribution": "blamed"
+    },
+    {
+      "company": "Rapid7",
+      "events": 1,
+      "disclosed_roles": 0,
+      "latest_date": "2026-08-10",
+      "attribution": "mixed"
+    },
+    {
+      "company": "Rapyd",
+      "events": 1,
+      "disclosed_roles": 0,
+      "latest_date": "2026-05-28",
+      "attribution": "explicit"
+    },
+    {
+      "company": "Reach plc",
+      "events": 1,
+      "disclosed_roles": 0,
+      "latest_date": "2026-09-16",
+      "attribution": "mixed"
+    },
+    {
+      "company": "Recruit Holdings (Indeed and Glassdoor)",
+      "events": 1,
+      "disclosed_roles": 0,
+      "latest_date": "2025-07-10",
+      "attribution": "mixed"
+    },
+    {
+      "company": "Revere Health",
+      "events": 1,
+      "disclosed_roles": 0,
+      "latest_date": "2025-11-03",
+      "attribution": "explicit"
+    },
+    {
+      "company": "SAP",
+      "events": 2,
+      "disclosed_roles": 0,
+      "latest_date": "2026-11-26",
+      "attribution": "blamed"
+    },
+    {
+      "company": "SSENSE",
+      "events": 1,
+      "disclosed_roles": 0,
+      "latest_date": "2026-06-22",
+      "attribution": "blamed"
+    },
+    {
+      "company": "SUSE",
+      "events": 1,
+      "disclosed_roles": 0,
+      "latest_date": "2026-11-02",
+      "attribution": "mixed"
+    },
+    {
+      "company": "Sage",
+      "events": 1,
+      "disclosed_roles": 0,
+      "latest_date": "2026-11-16",
+      "attribution": "mixed"
+    },
+    {
+      "company": "Salesforce",
+      "events": 2,
+      "disclosed_roles": 0,
+      "latest_date": "2026-02-10",
+      "attribution": "blamed"
+    },
+    {
+      "company": "San Benedetto",
+      "events": 1,
+      "disclosed_roles": 0,
+      "latest_date": "2026-11-10",
+      "attribution": "blamed"
+    },
+    {
+      "company": "Santander",
+      "events": 1,
+      "disclosed_roles": 0,
+      "latest_date": "2026-09-17",
+      "attribution": "blamed"
+    },
+    {
+      "company": "SentinelOne",
+      "events": 1,
+      "disclosed_roles": 0,
+      "latest_date": "2026-05-28",
+      "attribution": "mixed"
+    },
+    {
+      "company": "ServiceNow",
+      "events": 1,
+      "disclosed_roles": 0,
+      "latest_date": "2026-06-11",
+      "attribution": "mixed"
+    },
+    {
+      "company": "Shopify",
+      "events": 1,
+      "disclosed_roles": 0,
+      "latest_date": "2026-01-21",
+      "attribution": "mixed"
+    },
+    {
+      "company": "Skai",
+      "events": 1,
+      "disclosed_roles": 0,
+      "latest_date": "2026-06-03",
+      "attribution": "mixed"
+    },
+    {
+      "company": "Skyscanner",
+      "events": 1,
+      "disclosed_roles": 0,
+      "latest_date": "2026-11-23",
+      "attribution": "blamed"
+    },
+    {
+      "company": "Snap",
+      "events": 1,
+      "disclosed_roles": 0,
+      "latest_date": "2026-04-15",
+      "attribution": "mixed"
+    },
+    {
+      "company": "Snowflake",
+      "events": 1,
+      "disclosed_roles": 0,
+      "latest_date": "2026-03-19",
+      "attribution": "blamed"
+    },
+    {
+      "company": "Snyk",
+      "events": 1,
+      "disclosed_roles": 0,
+      "latest_date": "2026-06-24",
+      "attribution": "mixed"
+    },
+    {
+      "company": "Sparkgeo",
+      "events": 1,
+      "disclosed_roles": 0,
+      "latest_date": "2026-08-05",
+      "attribution": "mixed"
+    },
+    {
+      "company": "Sprout Social, Inc.",
+      "events": 1,
+      "disclosed_roles": 0,
+      "latest_date": "2026-07-15",
+      "attribution": "mixed"
+    },
+    {
+      "company": "Square Enix",
+      "events": 1,
+      "disclosed_roles": 0,
+      "latest_date": "2025-11-06",
+      "attribution": "mixed"
+    },
+    {
+      "company": "Stack Overflow",
+      "events": 1,
+      "disclosed_roles": 0,
+      "latest_date": "2023-10-16",
+      "attribution": "blamed"
+    },
+    {
+      "company": "Standard Chartered",
+      "events": 1,
+      "disclosed_roles": 0,
+      "latest_date": "2026-05-19",
+      "attribution": "mixed"
+    },
+    {
+      "company": "Starling Bank",
+      "events": 1,
+      "disclosed_roles": 0,
+      "latest_date": "2026-07-03",
+      "attribution": "mixed"
+    },
+    {
+      "company": "Sunrise",
+      "events": 1,
+      "disclosed_roles": 0,
+      "latest_date": "2026-09-21",
+      "attribution": "mixed"
+    },
+    {
+      "company": "SuperOps",
+      "events": 1,
+      "disclosed_roles": 0,
+      "latest_date": "2026-04-24",
+      "attribution": "blamed"
+    },
+    {
+      "company": "Swiggy",
+      "events": 1,
+      "disclosed_roles": 0,
+      "latest_date": "2026-11-26",
+      "attribution": "blamed"
+    },
+    {
+      "company": "T-Mobile",
+      "events": 1,
+      "disclosed_roles": 0,
+      "latest_date": "2023-08-24",
+      "attribution": "mixed"
+    },
+    {
+      "company": "TD Bank Group",
+      "events": 1,
+      "disclosed_roles": 0,
+      "latest_date": "2025-05-22",
+      "attribution": "mixed"
+    },
+    {
+      "company": "TEGNA",
+      "events": 1,
+      "disclosed_roles": 0,
+      "latest_date": "2026-11-25",
+      "attribution": "blamed"
+    },
+    {
+      "company": "Tailwind Labs",
+      "events": 1,
+      "disclosed_roles": 0,
+      "latest_date": "2026-01-07",
+      "attribution": "explicit"
+    },
+    {
+      "company": "Tamedia",
+      "events": 1,
+      "disclosed_roles": 0,
+      "latest_date": "2026-10-05",
+      "attribution": "mixed"
+    },
+    {
+      "company": "Tata Consultancy Services (TCS)",
+      "events": 1,
+      "disclosed_roles": 0,
+      "latest_date": "2025-07-27",
+      "attribution": "mixed"
+    },
+    {
+      "company": "Telegraph Media Group",
+      "events": 1,
+      "disclosed_roles": 0,
+      "latest_date": "2026-10-23",
+      "attribution": "mixed"
+    },
+    {
+      "company": "Telenor Norge",
+      "events": 1,
+      "disclosed_roles": 0,
+      "latest_date": "2024-04-03",
+      "attribution": "mixed"
+    },
+    {
+      "company": "Teleperformance",
+      "events": 1,
+      "disclosed_roles": 0,
+      "latest_date": "2026-02-26",
+      "attribution": "mixed"
+    },
+    {
+      "company": "Telia",
+      "events": 2,
+      "disclosed_roles": 0,
+      "latest_date": "2026-10-12",
+      "attribution": "mixed"
+    },
+    {
+      "company": "Telstra",
+      "events": 3,
+      "disclosed_roles": 0,
+      "latest_date": "2026-02-10",
+      "attribution": "mixed"
+    },
+    {
+      "company": "Telstra International",
+      "events": 1,
+      "disclosed_roles": 0,
+      "latest_date": "2026-04-23",
+      "attribution": "blamed"
+    },
+    {
+      "company": "Telus",
+      "events": 1,
+      "disclosed_roles": 0,
+      "latest_date": "2025-02-13",
+      "attribution": "mixed"
+    },
+    {
+      "company": "The 1% Club",
+      "events": 1,
+      "disclosed_roles": 0,
+      "latest_date": "2024-11-06",
+      "attribution": "mixed"
+    },
+    {
+      "company": "The Bancorp",
+      "events": 1,
+      "disclosed_roles": 0,
+      "latest_date": "2026-09-04",
+      "attribution": "mixed"
+    },
+    {
+      "company": "The Washington Post",
+      "events": 1,
+      "disclosed_roles": 0,
+      "latest_date": "2026-02-04",
+      "attribution": "mixed"
+    },
+    {
+      "company": "Thinkific",
+      "events": 1,
+      "disclosed_roles": 0,
+      "latest_date": "2026-09-23",
+      "attribution": "mixed"
+    },
+    {
+      "company": "Thomson Reuters Corporation",
+      "events": 1,
+      "disclosed_roles": 0,
+      "latest_date": "2026-07-13",
+      "attribution": "blamed"
+    },
+    {
+      "company": "ThredUp",
+      "events": 1,
+      "disclosed_roles": 0,
+      "latest_date": "2024-05-06",
+      "attribution": "mixed"
+    },
+    {
+      "company": "Ticketmaster",
+      "events": 1,
+      "disclosed_roles": 0,
+      "latest_date": "2026-05-06",
+      "attribution": "blamed"
+    },
+    {
+      "company": "TikTok",
+      "events": 5,
+      "disclosed_roles": 0,
+      "latest_date": "2026-08-05",
+      "attribution": "blamed"
+    },
+    {
+      "company": "TomTom",
+      "events": 1,
+      "disclosed_roles": 0,
+      "latest_date": "2025-06-30",
+      "attribution": "mixed"
+    },
+    {
+      "company": "Translation Bureau (Public Services and Procurement Canada)",
+      "events": 1,
+      "disclosed_roles": 0,
+      "latest_date": "2025-03-20",
+      "attribution": "mixed"
+    },
+    {
+      "company": "Tripadvisor",
+      "events": 2,
+      "disclosed_roles": 0,
+      "latest_date": "2026-11-04",
+      "attribution": "mixed"
+    },
+    {
+      "company": "Turnitin",
+      "events": 1,
+      "disclosed_roles": 0,
+      "latest_date": "2023-04-18",
+      "attribution": "explicit"
+    },
+    {
+      "company": "UKG",
+      "events": 1,
+      "disclosed_roles": 0,
+      "latest_date": "2026-04-15",
+      "attribution": "mixed"
+    },
+    {
+      "company": "UPS",
+      "events": 1,
+      "disclosed_roles": 0,
+      "latest_date": "2025-10-28",
+      "attribution": "blamed"
+    },
+    {
+      "company": "Uber",
+      "events": 2,
+      "disclosed_roles": 0,
+      "latest_date": "2026-09-02",
+      "attribution": "blamed"
+    },
+    {
+      "company": "Umicore",
+      "events": 1,
+      "disclosed_roles": 0,
+      "latest_date": "2026-11-12",
+      "attribution": "mixed"
+    },
+    {
+      "company": "Unbabel",
+      "events": 1,
+      "disclosed_roles": 0,
+      "latest_date": "2025-01-20",
+      "attribution": "mixed"
+    },
+    {
+      "company": "Unico",
+      "events": 1,
+      "disclosed_roles": 0,
+      "latest_date": "2026-10-29",
+      "attribution": "mixed"
+    },
+    {
+      "company": "Upwork",
+      "events": 1,
+      "disclosed_roles": 0,
+      "latest_date": "2026-05-07",
+      "attribution": "mixed"
+    },
+    {
+      "company": "VerSe Innovation",
+      "events": 1,
+      "disclosed_roles": 0,
+      "latest_date": "2025-05-17",
+      "attribution": "mixed"
+    },
+    {
+      "company": "Verbit",
+      "events": 1,
+      "disclosed_roles": 0,
+      "latest_date": "2025-09-10",
+      "attribution": "mixed"
+    },
+    {
+      "company": "Verily",
+      "events": 1,
+      "disclosed_roles": 0,
+      "latest_date": "2025-08-25",
+      "attribution": "mixed"
+    },
+    {
+      "company": "Verizon",
+      "events": 2,
+      "disclosed_roles": 0,
+      "latest_date": "2026-05-07",
+      "attribution": "blamed"
+    },
+    {
+      "company": "Vermont Information Processing",
+      "events": 1,
+      "disclosed_roles": 0,
+      "latest_date": "2026-10-20",
+      "attribution": "blamed"
+    },
+    {
+      "company": "VideoAmp",
+      "events": 1,
+      "disclosed_roles": 0,
+      "latest_date": "2026-08-07",
+      "attribution": "mixed"
+    },
+    {
+      "company": "Virgin Media O2",
+      "events": 1,
+      "disclosed_roles": 0,
+      "latest_date": "2026-10-31",
+      "attribution": "mixed"
+    },
+    {
+      "company": "Visa Inc.",
+      "events": 1,
+      "disclosed_roles": 0,
+      "latest_date": "2026-07-28",
+      "attribution": "mixed"
+    },
+    {
+      "company": "Vodafone Germany",
+      "events": 2,
+      "disclosed_roles": 0,
+      "latest_date": "2026-11-09",
+      "attribution": "mixed"
+    },
+    {
+      "company": "Volkswagen",
+      "events": 1,
+      "disclosed_roles": 0,
+      "latest_date": "2026-09-30",
+      "attribution": "mixed"
+    },
+    {
+      "company": "Volvo Cars",
+      "events": 1,
+      "disclosed_roles": 0,
+      "latest_date": "2026-03-31",
+      "attribution": "mixed"
+    },
+    {
+      "company": "Vulse",
+      "events": 1,
+      "disclosed_roles": 0,
+      "latest_date": "2026-10-29",
+      "attribution": "mixed"
+    },
+    {
+      "company": "WPP",
+      "events": 1,
+      "disclosed_roles": 0,
+      "latest_date": "2026-09-01",
+      "attribution": "blamed"
+    },
+    {
+      "company": "Walmart",
+      "events": 1,
+      "disclosed_roles": 0,
+      "latest_date": "2026-05-12",
+      "attribution": "blamed"
+    },
+    {
+      "company": "Wayfair",
+      "events": 1,
+      "disclosed_roles": 0,
+      "latest_date": "2025-03-07",
+      "attribution": "blamed"
+    },
+    {
+      "company": "Webflow",
+      "events": 1,
+      "disclosed_roles": 0,
+      "latest_date": "2026-05-27",
+      "attribution": "mixed"
+    },
+    {
+      "company": "Wells Fargo",
+      "events": 2,
+      "disclosed_roles": 0,
+      "latest_date": "2026-09-15",
+      "attribution": "explicit"
+    },
+    {
+      "company": "Whatfix",
+      "events": 1,
+      "disclosed_roles": 0,
+      "latest_date": "2025-12-09",
+      "attribution": "mixed"
+    },
+    {
+      "company": "Willis Towers Watson (WTW)",
+      "events": 1,
+      "disclosed_roles": 0,
+      "latest_date": "2026-07-30",
+      "attribution": "mixed"
+    },
+    {
+      "company": "WiseTech Global",
+      "events": 2,
+      "disclosed_roles": 0,
+      "latest_date": "2026-02-25",
+      "attribution": "mixed"
+    },
+    {
+      "company": "Wix.com",
+      "events": 1,
+      "disclosed_roles": 0,
+      "latest_date": "2026-05-28",
+      "attribution": "mixed"
+    },
+    {
+      "company": "Woodside Energy",
+      "events": 1,
+      "disclosed_roles": 0,
+      "latest_date": "2026-11-04",
+      "attribution": "mixed"
+    },
+    {
+      "company": "Worcestershire County Council",
+      "events": 1,
+      "disclosed_roles": 0,
+      "latest_date": "2026-05-20",
+      "attribution": "mixed"
+    },
+    {
+      "company": "Workday",
+      "events": 1,
+      "disclosed_roles": 0,
+      "latest_date": "2025-02-05",
+      "attribution": "mixed"
+    },
+    {
+      "company": "Worldia",
+      "events": 1,
+      "disclosed_roles": 0,
+      "latest_date": "2026-09-17",
+      "attribution": "explicit"
+    },
+    {
+      "company": "Yellow.ai",
+      "events": 1,
+      "disclosed_roles": 0,
+      "latest_date": "2025-12-23",
+      "attribution": "explicit"
+    },
+    {
+      "company": "Yelp",
+      "events": 1,
+      "disclosed_roles": 0,
+      "latest_date": "2026-11-18",
+      "attribution": "mixed"
+    },
+    {
+      "company": "Yotpo",
+      "events": 1,
+      "disclosed_roles": 0,
+      "latest_date": "2025-08-05",
+      "attribution": "mixed"
+    },
+    {
+      "company": "Zap Africa",
+      "events": 1,
+      "disclosed_roles": 0,
+      "latest_date": "2026-02-28",
+      "attribution": "mixed"
+    },
+    {
+      "company": "Zomato",
+      "events": 2,
+      "disclosed_roles": 0,
+      "latest_date": "2026-08-31",
+      "attribution": "blamed"
+    },
+    {
+      "company": "ZoomInfo",
+      "events": 1,
+      "disclosed_roles": 0,
+      "latest_date": "2026-05-11",
+      "attribution": "mixed"
+    },
+    {
+      "company": "Zscaler, Inc.",
+      "events": 1,
+      "disclosed_roles": 0,
+      "latest_date": "2026-09-01",
+      "attribution": "mixed"
+    },
+    {
+      "company": "eBay",
+      "events": 1,
+      "disclosed_roles": 0,
+      "latest_date": "2026-10-20",
+      "attribution": "blamed"
+    },
+    {
+      "company": "iHeartMedia",
+      "events": 1,
+      "disclosed_roles": 0,
+      "latest_date": "2026-06-23",
+      "attribution": "mixed"
+    },
+    {
+      "company": "lastminute.com",
+      "events": 1,
+      "disclosed_roles": 0,
+      "latest_date": "2026-06-17",
+      "attribution": "mixed"
+    },
+    {
+      "company": "monday.com",
+      "events": 1,
+      "disclosed_roles": 0,
+      "latest_date": "2026-07-22",
+      "attribution": "mixed"
+    },
+    {
+      "company": "reAlpha",
+      "events": 1,
+      "disclosed_roles": 0,
+      "latest_date": "2026-05-06",
+      "attribution": "mixed"
+    }
+  ]
+}
