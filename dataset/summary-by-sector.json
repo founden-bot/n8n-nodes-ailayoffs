@@ -1,0 +1,1427 @@
+{
+  "asOf": "Dec 8, 2026",
+  "license": "CC BY 4.0",
+  "source": "https://ailayoffs.org/api/index",
+  "sectors": [
+    {
+      "sector": "AI drug-discovery software",
+      "events": 1,
+      "disclosed_roles": 0
+    },
+    {
+      "sector": "AI language technology (translation software)",
+      "events": 1,
+      "disclosed_roles": 0
+    },
+    {
+      "sector": "AI software for drug discovery",
+      "events": 2,
+      "disclosed_roles": 0
+    },
+    {
+      "sector": "AI transcription and captioning",
+      "events": 1,
+      "disclosed_roles": 0
+    },
+    {
+      "sector": "AI translation software",
+      "events": 1,
+      "disclosed_roles": 0
+    },
+    {
+      "sector": "Accounting and business software",
+      "events": 1,
+      "disclosed_roles": 0
+    },
+    {
+      "sector": "Advertising and marketing services",
+      "events": 1,
+      "disclosed_roles": 0
+    },
+    {
+      "sector": "Advertising measurement software",
+      "events": 1,
+      "disclosed_roles": 0
+    },
+    {
+      "sector": "Airline",
+      "events": 3,
+      "disclosed_roles": 0
+    },
+    {
+      "sector": "Airlines / aviation group",
+      "events": 1,
+      "disclosed_roles": 0
+    },
+    {
+      "sector": "Analytics software and credit scoring",
+      "events": 1,
+      "disclosed_roles": 0
+    },
+    {
+      "sector": "Appointment booking software (beauty and wellness)",
+      "events": 1,
+      "disclosed_roles": 0
+    },
+    {
+      "sector": "Artificial intelligence (AI models and software)",
+      "events": 1,
+      "disclosed_roles": 0
+    },
+    {
+      "sector": "Asset management",
+      "events": 1,
+      "disclosed_roles": 0
+    },
+    {
+      "sector": "Audience measurement",
+      "events": 1,
+      "disclosed_roles": 0
+    },
+    {
+      "sector": "Automotive",
+      "events": 4,
+      "disclosed_roles": 0
+    },
+    {
+      "sector": "Automotive software",
+      "events": 2,
+      "disclosed_roles": 0
+    },
+    {
+      "sector": "B2B sales data software",
+      "events": 1,
+      "disclosed_roles": 0
+    },
+    {
+      "sector": "BPO / Call Centers",
+      "events": 1,
+      "disclosed_roles": 0
+    },
+    {
+      "sector": "Banking",
+      "events": 33,
+      "disclosed_roles": 0
+    },
+    {
+      "sector": "Banking (fintech partner bank)",
+      "events": 1,
+      "disclosed_roles": 0
+    },
+    {
+      "sector": "Banking (wealth management)",
+      "events": 1,
+      "disclosed_roles": 0
+    },
+    {
+      "sector": "Banking / financial services",
+      "events": 1,
+      "disclosed_roles": 0
+    },
+    {
+      "sector": "Beverage industry software",
+      "events": 1,
+      "disclosed_roles": 0
+    },
+    {
+      "sector": "Beverages (mineral water and soft drinks)",
+      "events": 1,
+      "disclosed_roles": 0
+    },
+    {
+      "sector": "Big Tech / Cloud",
+      "events": 5,
+      "disclosed_roles": 0
+    },
+    {
+      "sector": "Big Tech / Cloud / Software",
+      "events": 3,
+      "disclosed_roles": 0
+    },
+    {
+      "sector": "Big Tech / E-commerce / Cloud",
+      "events": 4,
+      "disclosed_roles": 0
+    },
+    {
+      "sector": "Big Tech / Social / AI",
+      "events": 2,
+      "disclosed_roles": 0
+    },
+    {
+      "sector": "Bitcoin mining / digital infrastructure",
+      "events": 1,
+      "disclosed_roles": 0
+    },
+    {
+      "sector": "Blockchain and AI infrastructure startup (crypto)",
+      "events": 1,
+      "disclosed_roles": 0
+    },
+    {
+      "sector": "Brewing",
+      "events": 1,
+      "disclosed_roles": 0
+    },
+    {
+      "sector": "Broadcast media (local TV stations)",
+      "events": 2,
+      "disclosed_roles": 0
+    },
+    {
+      "sector": "Broadcast media (radio)",
+      "events": 1,
+      "disclosed_roles": 0
+    },
+    {
+      "sector": "Business and trade media",
+      "events": 1,
+      "disclosed_roles": 0
+    },
+    {
+      "sector": "Business messaging software (CPaaS)",
+      "events": 3,
+      "disclosed_roles": 0
+    },
+    {
+      "sector": "Business software",
+      "events": 1,
+      "disclosed_roles": 0
+    },
+    {
+      "sector": "Business software (SaaS)",
+      "events": 1,
+      "disclosed_roles": 0
+    },
+    {
+      "sector": "Business travel management",
+      "events": 1,
+      "disclosed_roles": 0
+    },
+    {
+      "sector": "Chemicals / Materials",
+      "events": 1,
+      "disclosed_roles": 0
+    },
+    {
+      "sector": "Chemicals / Materials (advanced materials and metals recycling)",
+      "events": 1,
+      "disclosed_roles": 0
+    },
+    {
+      "sector": "Cloud data software",
+      "events": 1,
+      "disclosed_roles": 0
+    },
+    {
+      "sector": "Competitive intelligence software",
+      "events": 1,
+      "disclosed_roles": 0
+    },
+    {
+      "sector": "Connected-car software",
+      "events": 1,
+      "disclosed_roles": 0
+    },
+    {
+      "sector": "Consumer Goods (CPG)",
+      "events": 1,
+      "disclosed_roles": 0
+    },
+    {
+      "sector": "Consumer Goods / Tobacco",
+      "events": 2,
+      "disclosed_roles": 0
+    },
+    {
+      "sector": "Consumer apps / AI video models",
+      "events": 2,
+      "disclosed_roles": 0
+    },
+    {
+      "sector": "Consumer data and market research",
+      "events": 1,
+      "disclosed_roles": 0
+    },
+    {
+      "sector": "Consumer goods (small household appliances)",
+      "events": 1,
+      "disclosed_roles": 0
+    },
+    {
+      "sector": "Consumer internet (Dailyhunt, Josh)",
+      "events": 1,
+      "disclosed_roles": 0
+    },
+    {
+      "sector": "Consumer internet / social media",
+      "events": 2,
+      "disclosed_roles": 0
+    },
+    {
+      "sector": "Consumer software (family safety and location app)",
+      "events": 1,
+      "disclosed_roles": 0
+    },
+    {
+      "sector": "Consumer technology",
+      "events": 1,
+      "disclosed_roles": 0
+    },
+    {
+      "sector": "Contact centres and business process outsourcing (CRM/BPO)",
+      "events": 1,
+      "disclosed_roles": 0
+    },
+    {
+      "sector": "Contact-center software",
+      "events": 1,
+      "disclosed_roles": 0
+    },
+    {
+      "sector": "Conversational AI software",
+      "events": 1,
+      "disclosed_roles": 0
+    },
+    {
+      "sector": "Creative digital-asset marketplace (Shutterstock subsidiary)",
+      "events": 1,
+      "disclosed_roles": 0
+    },
+    {
+      "sector": "Creative technology (stock media and AI video tools)",
+      "events": 1,
+      "disclosed_roles": 0
+    },
+    {
+      "sector": "Creator membership platform",
+      "events": 1,
+      "disclosed_roles": 0
+    },
+    {
+      "sector": "Crypto / Fintech",
+      "events": 1,
+      "disclosed_roles": 0
+    },
+    {
+      "sector": "Crypto / fintech",
+      "events": 1,
+      "disclosed_roles": 0
+    },
+    {
+      "sector": "Crypto exchange",
+      "events": 1,
+      "disclosed_roles": 0
+    },
+    {
+      "sector": "Cryptocurrency exchange (fintech)",
+      "events": 1,
+      "disclosed_roles": 0
+    },
+    {
+      "sector": "Customer data software",
+      "events": 1,
+      "disclosed_roles": 0
+    },
+    {
+      "sector": "Customer experience and contact-centre software",
+      "events": 1,
+      "disclosed_roles": 0
+    },
+    {
+      "sector": "Customer success software (SaaS)",
+      "events": 1,
+      "disclosed_roles": 0
+    },
+    {
+      "sector": "Cybersecurity (SaaS and managed services)",
+      "events": 1,
+      "disclosed_roles": 0
+    },
+    {
+      "sector": "Cybersecurity (SaaS)",
+      "events": 1,
+      "disclosed_roles": 0
+    },
+    {
+      "sector": "Cybersecurity (asset intelligence software)",
+      "events": 1,
+      "disclosed_roles": 0
+    },
+    {
+      "sector": "Cybersecurity (cloud security and networking software)",
+      "events": 1,
+      "disclosed_roles": 0
+    },
+    {
+      "sector": "Cybersecurity (managed detection and response / security operations)",
+      "events": 1,
+      "disclosed_roles": 0
+    },
+    {
+      "sector": "Cybersecurity (managed detection and response)",
+      "events": 1,
+      "disclosed_roles": 0
+    },
+    {
+      "sector": "Cybersecurity Software",
+      "events": 1,
+      "disclosed_roles": 0
+    },
+    {
+      "sector": "Cybersecurity software",
+      "events": 4,
+      "disclosed_roles": 0
+    },
+    {
+      "sector": "Data analytics and digital operations services",
+      "events": 1,
+      "disclosed_roles": 0
+    },
+    {
+      "sector": "Data infrastructure software (cloud data warehouse)",
+      "events": 1,
+      "disclosed_roles": 0
+    },
+    {
+      "sector": "Data security and privacy software",
+      "events": 1,
+      "disclosed_roles": 0
+    },
+    {
+      "sector": "Design software",
+      "events": 2,
+      "disclosed_roles": 0
+    },
+    {
+      "sector": "Dev Tools",
+      "events": 1,
+      "disclosed_roles": 0
+    },
+    {
+      "sector": "Developer / Software",
+      "events": 1,
+      "disclosed_roles": 0
+    },
+    {
+      "sector": "Digital Media",
+      "events": 3,
+      "disclosed_roles": 0
+    },
+    {
+      "sector": "Digital banking",
+      "events": 1,
+      "disclosed_roles": 0
+    },
+    {
+      "sector": "Digital forensics software",
+      "events": 1,
+      "disclosed_roles": 0
+    },
+    {
+      "sector": "Digital media",
+      "events": 1,
+      "disclosed_roles": 0
+    },
+    {
+      "sector": "E-commerce (online marketplace)",
+      "events": 1,
+      "disclosed_roles": 0
+    },
+    {
+      "sector": "E-commerce (pan-African marketplace and logistics)",
+      "events": 1,
+      "disclosed_roles": 0
+    },
+    {
+      "sector": "E-commerce / Marketplace",
+      "events": 1,
+      "disclosed_roles": 0
+    },
+    {
+      "sector": "E-commerce / fintech",
+      "events": 1,
+      "disclosed_roles": 0
+    },
+    {
+      "sector": "E-commerce / online resale",
+      "events": 1,
+      "disclosed_roles": 0
+    },
+    {
+      "sector": "E-commerce enablement / SaaS",
+      "events": 1,
+      "disclosed_roles": 0
+    },
+    {
+      "sector": "E-commerce marketing software",
+      "events": 1,
+      "disclosed_roles": 0
+    },
+    {
+      "sector": "E-commerce software",
+      "events": 3,
+      "disclosed_roles": 0
+    },
+    {
+      "sector": "Education / Software",
+      "events": 7,
+      "disclosed_roles": 0
+    },
+    {
+      "sector": "Education technology / academic integrity software",
+      "events": 1,
+      "disclosed_roles": 0
+    },
+    {
+      "sector": "Energy and utilities",
+      "events": 1,
+      "disclosed_roles": 0
+    },
+    {
+      "sector": "Enterprise SaaS (CRM)",
+      "events": 1,
+      "disclosed_roles": 0
+    },
+    {
+      "sector": "Enterprise SaaS (IT workflow software)",
+      "events": 1,
+      "disclosed_roles": 0
+    },
+    {
+      "sector": "Enterprise SaaS (developer/collaboration software)",
+      "events": 1,
+      "disclosed_roles": 0
+    },
+    {
+      "sector": "Enterprise hardware / infrastructure",
+      "events": 1,
+      "disclosed_roles": 0
+    },
+    {
+      "sector": "Enterprise information management software",
+      "events": 1,
+      "disclosed_roles": 0
+    },
+    {
+      "sector": "Enterprise networking / infrastructure software",
+      "events": 2,
+      "disclosed_roles": 0
+    },
+    {
+      "sector": "Enterprise software (ERP)",
+      "events": 2,
+      "disclosed_roles": 0
+    },
+    {
+      "sector": "Enterprise software (digital adoption)",
+      "events": 1,
+      "disclosed_roles": 0
+    },
+    {
+      "sector": "Financial education (edtech)",
+      "events": 1,
+      "disclosed_roles": 0
+    },
+    {
+      "sector": "Financial services (pension administration and asset management)",
+      "events": 1,
+      "disclosed_roles": 0
+    },
+    {
+      "sector": "Financial services / Banking",
+      "events": 1,
+      "disclosed_roles": 0
+    },
+    {
+      "sector": "Financial services / Digital banking",
+      "events": 1,
+      "disclosed_roles": 0
+    },
+    {
+      "sector": "Fintech",
+      "events": 4,
+      "disclosed_roles": 0
+    },
+    {
+      "sector": "Fintech (custody for investment advisers)",
+      "events": 1,
+      "disclosed_roles": 0
+    },
+    {
+      "sector": "Fintech (digital bank)",
+      "events": 1,
+      "disclosed_roles": 0
+    },
+    {
+      "sector": "Fintech (digital payments)",
+      "events": 1,
+      "disclosed_roles": 0
+    },
+    {
+      "sector": "Fintech (neobanking)",
+      "events": 1,
+      "disclosed_roles": 0
+    },
+    {
+      "sector": "Fintech (payments)",
+      "events": 1,
+      "disclosed_roles": 0
+    },
+    {
+      "sector": "Fintech / Payments",
+      "events": 1,
+      "disclosed_roles": 0
+    },
+    {
+      "sector": "Fintech / Payments (AP/AR automation)",
+      "events": 1,
+      "disclosed_roles": 0
+    },
+    {
+      "sector": "Fintech / consumer banking app",
+      "events": 1,
+      "disclosed_roles": 0
+    },
+    {
+      "sector": "Fintech / customer service",
+      "events": 1,
+      "disclosed_roles": 0
+    },
+    {
+      "sector": "Fintech / digital payments",
+      "events": 2,
+      "disclosed_roles": 0
+    },
+    {
+      "sector": "Fintech / payments (one-click checkout)",
+      "events": 1,
+      "disclosed_roles": 0
+    },
+    {
+      "sector": "Food delivery and quick commerce",
+      "events": 2,
+      "disclosed_roles": 0
+    },
+    {
+      "sector": "Food manufacturing (chili sauce)",
+      "events": 1,
+      "disclosed_roles": 0
+    },
+    {
+      "sector": "Freight logistics software and brokerage",
+      "events": 2,
+      "disclosed_roles": 0
+    },
+    {
+      "sector": "Gaming",
+      "events": 1,
+      "disclosed_roles": 0
+    },
+    {
+      "sector": "Geospatial data engineering services",
+      "events": 1,
+      "disclosed_roles": 0
+    },
+    {
+      "sector": "Government (central civil service)",
+      "events": 1,
+      "disclosed_roles": 0
+    },
+    {
+      "sector": "Government (federal public service)",
+      "events": 1,
+      "disclosed_roles": 0
+    },
+    {
+      "sector": "Government (translation and interpretation services)",
+      "events": 1,
+      "disclosed_roles": 0
+    },
+    {
+      "sector": "Grocery retail",
+      "events": 2,
+      "disclosed_roles": 0
+    },
+    {
+      "sector": "HR / Payroll Software",
+      "events": 1,
+      "disclosed_roles": 0
+    },
+    {
+      "sector": "HR software",
+      "events": 1,
+      "disclosed_roles": 0
+    },
+    {
+      "sector": "Health insurance",
+      "events": 3,
+      "disclosed_roles": 0
+    },
+    {
+      "sector": "Health tech (Alphabet)",
+      "events": 1,
+      "disclosed_roles": 0
+    },
+    {
+      "sector": "Healthcare",
+      "events": 1,
+      "disclosed_roles": 0
+    },
+    {
+      "sector": "Healthcare / Revenue cycle",
+      "events": 1,
+      "disclosed_roles": 0
+    },
+    {
+      "sector": "Healthcare technology (SaaS)",
+      "events": 1,
+      "disclosed_roles": 0
+    },
+    {
+      "sector": "Home interiors (online platform)",
+      "events": 1,
+      "disclosed_roles": 0
+    },
+    {
+      "sector": "Hospitality Software (hotel property-management SaaS)",
+      "events": 1,
+      "disclosed_roles": 0
+    },
+    {
+      "sector": "Hospitality software (short-term rental management)",
+      "events": 1,
+      "disclosed_roles": 0
+    },
+    {
+      "sector": "IT management software for managed service providers",
+      "events": 1,
+      "disclosed_roles": 0
+    },
+    {
+      "sector": "IT services / BPO",
+      "events": 2,
+      "disclosed_roles": 0
+    },
+    {
+      "sector": "IT services / consulting",
+      "events": 1,
+      "disclosed_roles": 0
+    },
+    {
+      "sector": "IT services / enterprise tech",
+      "events": 1,
+      "disclosed_roles": 0
+    },
+    {
+      "sector": "IT services and consulting",
+      "events": 2,
+      "disclosed_roles": 0
+    },
+    {
+      "sector": "IT solutions / Value-added reseller",
+      "events": 1,
+      "disclosed_roles": 0
+    },
+    {
+      "sector": "Identity verification software",
+      "events": 1,
+      "disclosed_roles": 0
+    },
+    {
+      "sector": "Infrastructure engineering software",
+      "events": 1,
+      "disclosed_roles": 0
+    },
+    {
+      "sector": "Insurance",
+      "events": 5,
+      "disclosed_roles": 0
+    },
+    {
+      "sector": "Insurance (digital insurer)",
+      "events": 1,
+      "disclosed_roles": 0
+    },
+    {
+      "sector": "Insurance / Travel",
+      "events": 1,
+      "disclosed_roles": 0
+    },
+    {
+      "sector": "Insurance Brokerage / Fintech",
+      "events": 1,
+      "disclosed_roles": 0
+    },
+    {
+      "sector": "Insurance brokerage and fintech",
+      "events": 1,
+      "disclosed_roles": 0
+    },
+    {
+      "sector": "Insurance broking and advisory",
+      "events": 1,
+      "disclosed_roles": 0
+    },
+    {
+      "sector": "Internet / Marketplace",
+      "events": 1,
+      "disclosed_roles": 0
+    },
+    {
+      "sector": "Internet Infrastructure",
+      "events": 1,
+      "disclosed_roles": 0
+    },
+    {
+      "sector": "Legal",
+      "events": 2,
+      "disclosed_roles": 0
+    },
+    {
+      "sector": "Legal technology",
+      "events": 1,
+      "disclosed_roles": 0
+    },
+    {
+      "sector": "Live events ticketing",
+      "events": 1,
+      "disclosed_roles": 0
+    },
+    {
+      "sector": "Local government",
+      "events": 1,
+      "disclosed_roles": 0
+    },
+    {
+      "sector": "Local newspapers",
+      "events": 1,
+      "disclosed_roles": 0
+    },
+    {
+      "sector": "Local television broadcasting",
+      "events": 1,
+      "disclosed_roles": 0
+    },
+    {
+      "sector": "Logistics",
+      "events": 1,
+      "disclosed_roles": 0
+    },
+    {
+      "sector": "Logistics / Freight Brokerage",
+      "events": 1,
+      "disclosed_roles": 0
+    },
+    {
+      "sector": "Logistics software (SaaS)",
+      "events": 2,
+      "disclosed_roles": 0
+    },
+    {
+      "sector": "Management consulting",
+      "events": 1,
+      "disclosed_roles": 0
+    },
+    {
+      "sector": "Maps and location technology",
+      "events": 1,
+      "disclosed_roles": 0
+    },
+    {
+      "sector": "Marketing technology",
+      "events": 1,
+      "disclosed_roles": 0
+    },
+    {
+      "sector": "Media (news publishing)",
+      "events": 1,
+      "disclosed_roles": 0
+    },
+    {
+      "sector": "Media (newspapers)",
+      "events": 1,
+      "disclosed_roles": 0
+    },
+    {
+      "sector": "Media (television and streaming)",
+      "events": 1,
+      "disclosed_roles": 0
+    },
+    {
+      "sector": "Media / Broadcasting",
+      "events": 1,
+      "disclosed_roles": 0
+    },
+    {
+      "sector": "Media and entertainment",
+      "events": 3,
+      "disclosed_roles": 0
+    },
+    {
+      "sector": "Media and publishing",
+      "events": 1,
+      "disclosed_roles": 0
+    },
+    {
+      "sector": "Media monitoring and PR analytics",
+      "events": 1,
+      "disclosed_roles": 0
+    },
+    {
+      "sector": "Media/Journalism",
+      "events": 2,
+      "disclosed_roles": 0
+    },
+    {
+      "sector": "Mobile games",
+      "events": 2,
+      "disclosed_roles": 0
+    },
+    {
+      "sector": "Mobile marketing measurement (ad tech)",
+      "events": 1,
+      "disclosed_roles": 0
+    },
+    {
+      "sector": "Mortgage lending (fintech)",
+      "events": 1,
+      "disclosed_roles": 0
+    },
+    {
+      "sector": "Mortgage lending and servicing",
+      "events": 1,
+      "disclosed_roles": 0
+    },
+    {
+      "sector": "Music licensing and creative software",
+      "events": 1,
+      "disclosed_roles": 0
+    },
+    {
+      "sector": "News Publishing",
+      "events": 1,
+      "disclosed_roles": 0
+    },
+    {
+      "sector": "News publishing",
+      "events": 1,
+      "disclosed_roles": 0
+    },
+    {
+      "sector": "Newspaper publishing",
+      "events": 2,
+      "disclosed_roles": 0
+    },
+    {
+      "sector": "Newspapers and media",
+      "events": 1,
+      "disclosed_roles": 0
+    },
+    {
+      "sector": "Oil and gas",
+      "events": 1,
+      "disclosed_roles": 0
+    },
+    {
+      "sector": "Online course software",
+      "events": 1,
+      "disclosed_roles": 0
+    },
+    {
+      "sector": "Online creative courses (edtech)",
+      "events": 1,
+      "disclosed_roles": 0
+    },
+    {
+      "sector": "Online fashion retail",
+      "events": 1,
+      "disclosed_roles": 0
+    },
+    {
+      "sector": "Online food delivery",
+      "events": 1,
+      "disclosed_roles": 0
+    },
+    {
+      "sector": "Online home furnishings retail",
+      "events": 1,
+      "disclosed_roles": 0
+    },
+    {
+      "sector": "Online legal services",
+      "events": 1,
+      "disclosed_roles": 0
+    },
+    {
+      "sector": "Online local reviews and advertising",
+      "events": 1,
+      "disclosed_roles": 0
+    },
+    {
+      "sector": "Online luxury fashion retail",
+      "events": 1,
+      "disclosed_roles": 0
+    },
+    {
+      "sector": "Online personal styling (fashion e-commerce)",
+      "events": 1,
+      "disclosed_roles": 0
+    },
+    {
+      "sector": "Online publishing (gambling and esports news sites)",
+      "events": 1,
+      "disclosed_roles": 0
+    },
+    {
+      "sector": "Online recruiting (early-career network)",
+      "events": 1,
+      "disclosed_roles": 0
+    },
+    {
+      "sector": "Online recruiting / HR technology (job search and employer reviews)",
+      "events": 1,
+      "disclosed_roles": 0
+    },
+    {
+      "sector": "Online test preparation and education (edtech)",
+      "events": 1,
+      "disclosed_roles": 0
+    },
+    {
+      "sector": "Online travel",
+      "events": 3,
+      "disclosed_roles": 0
+    },
+    {
+      "sector": "Online travel / E-commerce",
+      "events": 1,
+      "disclosed_roles": 0
+    },
+    {
+      "sector": "Open-source enterprise software",
+      "events": 1,
+      "disclosed_roles": 0
+    },
+    {
+      "sector": "Payments / Fintech",
+      "events": 1,
+      "disclosed_roles": 0
+    },
+    {
+      "sector": "Payments and credit cards",
+      "events": 1,
+      "disclosed_roles": 0
+    },
+    {
+      "sector": "Payments and financial technology",
+      "events": 1,
+      "disclosed_roles": 0
+    },
+    {
+      "sector": "Pharmaceuticals",
+      "events": 2,
+      "disclosed_roles": 0
+    },
+    {
+      "sector": "Pharmaceuticals and vaccines",
+      "events": 1,
+      "disclosed_roles": 0
+    },
+    {
+      "sector": "Product-management software (SaaS)",
+      "events": 1,
+      "disclosed_roles": 0
+    },
+    {
+      "sector": "Productivity software (SaaS)",
+      "events": 1,
+      "disclosed_roles": 0
+    },
+    {
+      "sector": "Professional information / Media",
+      "events": 1,
+      "disclosed_roles": 0
+    },
+    {
+      "sector": "Professional services",
+      "events": 2,
+      "disclosed_roles": 0
+    },
+    {
+      "sector": "Public broadcasting",
+      "events": 1,
+      "disclosed_roles": 0
+    },
+    {
+      "sector": "Public radio broadcasting",
+      "events": 1,
+      "disclosed_roles": 0
+    },
+    {
+      "sector": "Quick commerce and food delivery",
+      "events": 1,
+      "disclosed_roles": 0
+    },
+    {
+      "sector": "Real estate",
+      "events": 1,
+      "disclosed_roles": 0
+    },
+    {
+      "sector": "Real estate software",
+      "events": 1,
+      "disclosed_roles": 0
+    },
+    {
+      "sector": "Real estate technology",
+      "events": 1,
+      "disclosed_roles": 0
+    },
+    {
+      "sector": "Real estate technology (online home buying)",
+      "events": 1,
+      "disclosed_roles": 0
+    },
+    {
+      "sector": "Regional newspapers",
+      "events": 1,
+      "disclosed_roles": 0
+    },
+    {
+      "sector": "Retail",
+      "events": 1,
+      "disclosed_roles": 0
+    },
+    {
+      "sector": "Retail (home goods, online and in stores)",
+      "events": 1,
+      "disclosed_roles": 0
+    },
+    {
+      "sector": "Retail (supermarkets)",
+      "events": 1,
+      "disclosed_roles": 0
+    },
+    {
+      "sector": "Semiconductors",
+      "events": 2,
+      "disclosed_roles": 0
+    },
+    {
+      "sector": "Small-business management software",
+      "events": 1,
+      "disclosed_roles": 0
+    },
+    {
+      "sector": "Smart building / Property technology software",
+      "events": 1,
+      "disclosed_roles": 0
+    },
+    {
+      "sector": "Social media",
+      "events": 3,
+      "disclosed_roles": 0
+    },
+    {
+      "sector": "Social media (US joint venture; office including content moderation)",
+      "events": 1,
+      "disclosed_roles": 0
+    },
+    {
+      "sector": "Social media (trust and safety, content moderation)",
+      "events": 1,
+      "disclosed_roles": 0
+    },
+    {
+      "sector": "Software",
+      "events": 11,
+      "disclosed_roles": 0
+    },
+    {
+      "sector": "Software (Apple device management)",
+      "events": 1,
+      "disclosed_roles": 0
+    },
+    {
+      "sector": "Software (CRM and marketing platform)",
+      "events": 1,
+      "disclosed_roles": 0
+    },
+    {
+      "sector": "Software (LinkedIn employee advocacy)",
+      "events": 1,
+      "disclosed_roles": 0
+    },
+    {
+      "sector": "Software (incident management / DevOps SaaS)",
+      "events": 1,
+      "disclosed_roles": 0
+    },
+    {
+      "sector": "Software (point of sale and commerce)",
+      "events": 1,
+      "disclosed_roles": 0
+    },
+    {
+      "sector": "Software (product analytics)",
+      "events": 1,
+      "disclosed_roles": 0
+    },
+    {
+      "sector": "Software (sales CRM)",
+      "events": 1,
+      "disclosed_roles": 0
+    },
+    {
+      "sector": "Software / Cybersecurity",
+      "events": 1,
+      "disclosed_roles": 0
+    },
+    {
+      "sector": "Software / Search & observability",
+      "events": 1,
+      "disclosed_roles": 0
+    },
+    {
+      "sector": "Software / Social media management",
+      "events": 1,
+      "disclosed_roles": 0
+    },
+    {
+      "sector": "Software / Work management",
+      "events": 1,
+      "disclosed_roles": 0
+    },
+    {
+      "sector": "Software / cloud",
+      "events": 1,
+      "disclosed_roles": 0
+    },
+    {
+      "sector": "Software / developer tools (open source)",
+      "events": 1,
+      "disclosed_roles": 0
+    },
+    {
+      "sector": "Software development tools",
+      "events": 1,
+      "disclosed_roles": 0
+    },
+    {
+      "sector": "Solar and home energy equipment",
+      "events": 2,
+      "disclosed_roles": 0
+    },
+    {
+      "sector": "Sports data (real-time data feeds for betting, fantasy and media)",
+      "events": 1,
+      "disclosed_roles": 0
+    },
+    {
+      "sector": "Technology (AI models)",
+      "events": 1,
+      "disclosed_roles": 0
+    },
+    {
+      "sector": "Technology (VR, metaverse and wearables hardware)",
+      "events": 1,
+      "disclosed_roles": 0
+    },
+    {
+      "sector": "Technology (cloud / managed services)",
+      "events": 1,
+      "disclosed_roles": 0
+    },
+    {
+      "sector": "Technology (enterprise software/cloud)",
+      "events": 2,
+      "disclosed_roles": 0
+    },
+    {
+      "sector": "Technology / Ridesharing",
+      "events": 2,
+      "disclosed_roles": 0
+    },
+    {
+      "sector": "Technology / Services",
+      "events": 1,
+      "disclosed_roles": 0
+    },
+    {
+      "sector": "Technology hardware (PCs and printers)",
+      "events": 1,
+      "disclosed_roles": 0
+    },
+    {
+      "sector": "Technology services and software",
+      "events": 3,
+      "disclosed_roles": 0
+    },
+    {
+      "sector": "Telecom",
+      "events": 8,
+      "disclosed_roles": 0
+    },
+    {
+      "sector": "Telecom / BPO",
+      "events": 1,
+      "disclosed_roles": 0
+    },
+    {
+      "sector": "Telecom equipment",
+      "events": 2,
+      "disclosed_roles": 0
+    },
+    {
+      "sector": "Telecom software and IT services",
+      "events": 2,
+      "disclosed_roles": 0
+    },
+    {
+      "sector": "Telecommunications",
+      "events": 9,
+      "disclosed_roles": 0
+    },
+    {
+      "sector": "Telecommunications (broadband, mobile and TV)",
+      "events": 1,
+      "disclosed_roles": 0
+    },
+    {
+      "sector": "Telecommunications (cable, broadband and wireless)",
+      "events": 1,
+      "disclosed_roles": 0
+    },
+    {
+      "sector": "Travel (tailor-made tour operator)",
+      "events": 1,
+      "disclosed_roles": 0
+    },
+    {
+      "sector": "Video game services (localisation, testing, audio)",
+      "events": 1,
+      "disclosed_roles": 0
+    },
+    {
+      "sector": "Video games",
+      "events": 1,
+      "disclosed_roles": 0
+    },
+    {
+      "sector": "Vocational training and exam preparation",
+      "events": 1,
+      "disclosed_roles": 0
+    },
+    {
+      "sector": "Water, hygiene and infection prevention",
+      "events": 1,
+      "disclosed_roles": 0
+    },
+    {
+      "sector": "Wealth-management software (fintech)",
+      "events": 1,
+      "disclosed_roles": 0
+    },
+    {
+      "sector": "Web hosting and cloud services",
+      "events": 1,
+      "disclosed_roles": 0
+    },
+    {
+      "sector": "Website Builder / SaaS",
+      "events": 1,
+      "disclosed_roles": 0
+    },
+    {
+      "sector": "Website-building software (SaaS)",
+      "events": 1,
+      "disclosed_roles": 0
+    },
+    {
+      "sector": "Website-building software (WordPress)",
+      "events": 1,
+      "disclosed_roles": 0
+    },
+    {
+      "sector": "autonomous-vehicle testing software",
+      "events": 1,
+      "disclosed_roles": 0
+    },
+    {
+      "sector": "crypto data and analytics",
+      "events": 1,
+      "disclosed_roles": 0
+    },
+    {
+      "sector": "crypto exchange",
+      "events": 1,
+      "disclosed_roles": 0
+    },
+    {
+      "sector": "cybersecurity software",
+      "events": 1,
+      "disclosed_roles": 0
+    },
+    {
+      "sector": "data observability software",
+      "events": 1,
+      "disclosed_roles": 0
+    },
+    {
+      "sector": "digital asset custody and infrastructure",
+      "events": 1,
+      "disclosed_roles": 0
+    },
+    {
+      "sector": "gambling affiliate marketing and sports data",
+      "events": 1,
+      "disclosed_roles": 0
+    },
+    {
+      "sector": "geolocation and fraud-prevention software",
+      "events": 1,
+      "disclosed_roles": 0
+    },
+    {
+      "sector": "iGaming / Online gambling technology",
+      "events": 2,
+      "disclosed_roles": 0
+    },
+    {
+      "sector": "marketing and customer-engagement software",
+      "events": 1,
+      "disclosed_roles": 0
+    },
+    {
+      "sector": "mobile games (skill-based competitions)",
+      "events": 1,
+      "disclosed_roles": 0
+    },
+    {
+      "sector": "online freelance-work marketplace",
+      "events": 1,
+      "disclosed_roles": 0
+    },
+    {
+      "sector": "online grocery technology and warehouse robotics",
+      "events": 2,
+      "disclosed_roles": 0
+    },
+    {
+      "sector": "online home-services marketplace",
+      "events": 1,
+      "disclosed_roles": 0
+    },
+    {
+      "sector": "online travel agency",
+      "events": 1,
+      "disclosed_roles": 0
+    },
+    {
+      "sector": "tech career upskilling (edtech)",
+      "events": 1,
+      "disclosed_roles": 0
+    }
+  ]
+}
