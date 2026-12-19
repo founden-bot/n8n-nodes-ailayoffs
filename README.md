@@ -77,3 +77,16 @@ Built and tested with n8n 1.x (n8n nodes API version 1). No runtime dependencies
 ## Version history
 
 - 0.1.0: first release (trigger, company lookup, WARN notices and layoffs).
+
+## Node.js CLI & Client (`@ailayoffs/warn-cli`)
+
+Query US WARN notices and export filtered Data Pass CSVs straight from the terminal or Node.js 18+ with zero dependencies:
+
+```bash
+# Keyless live index & US WARN search
+npx @ailayoffs/warn-cli index
+npx @ailayoffs/warn-cli search "california"
+
+# Full 2025+ all-employer US WARN CSV (Data Pass: $99/mo at https://ailayoffs.org/pricing#pro-plans)
+AILAYOFFS_API_KEY=your_key npx @ailayoffs/warn-cli export-warn --state CA,NY --min-jobs 50 > warn.csv
+```
