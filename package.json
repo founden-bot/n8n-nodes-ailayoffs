@@ -1,7 +1,7 @@
 {
     "name": "n8n-nodes-ailayoffs",
-    "version": "0.1.0",
-    "description": "AI Layoffs for n8n: trigger on new US WARN notices and job cuts worldwide, and look up any company's layoffs by web domain, ticker or name.",
+    "version": "0.1.1",
+    "description": "AI Layoffs for n8n: trigger on daily US WARN notices (43 states + DC) and worldwide job cuts, look up any company by domain or ticker, or pull full CSV/API feeds via the $99/mo Data Pass.",
     "license": "MIT",
     "homepage": "https://ailayoffs.org/integrations",
     "keywords": [
@@ -11,7 +11,10 @@
         "warn act",
         "job cuts",
         "company data",
-        "sales intelligence"
+        "sales intelligence",
+        "workforce analytics",
+        "recruiting",
+        "mcp"
     ],
     "author": {
         "name": "AI Layoffs",
