@@ -17,7 +17,7 @@ For teams ingesting every US WARN filing into spreadsheets, CRMs, or internal mo
 - **All-employers US WARN CSV (`GET /api/licensed/warn-notices.csv`)**: 9,574+ 2025+ listed and private US WARN notices across 43 states and DC, filterable by `?state=`, `?min_jobs=`, `?closure=true`, `?upcoming=true`, and `?since=YYYY-MM-DD`.
 - **Ticker-keyed WARN CSV (`GET /api/licensed/warn-notices-by-ticker.csv`)**: 7,100+ historical US WARN filings since 2019 mapped to stock tickers.
 - **High-limit REST API (`GET /api/v1/warn-notices`, `/api/v1/layoffs`, `/api/v1/company`)**: up to 1,000 rows and 365 days per request, JSON or `format=csv`, closure and upcoming filters.
-- **Self-serve activation**: [$99/month or $990/year](https://ailayoffs.org/pricing?from=github#pro-plans) with instant API key provisioning, or start with a free 30-day evaluation key at [ailayoffs.org/integrations](https://ailayoffs.org/integrations).
+- **Self-serve activation**: [$99/month or $990/year](https://ailayoffs.org/pricing?from=github#pro-plans) (1 seat) or **$249/month ($2,490/year) 5-seat Team Data Pass** (self-serve Team Seat Manager + single Stripe business tax invoice) with instant API key provisioning, or start with a free 30-day evaluation key at [ailayoffs.org/integrations](https://ailayoffs.org/integrations).
 
 Lower-volume alternatives: [Pro Layoff Alerts ($29/mo, 14-day free trial)](https://ailayoffs.org/layoff-alerts), [one-time US WARN CSV ($49)](https://ailayoffs.org/warn-notices/download), or per-lookup company enrichment ($0.04 per matched company, misses free).
 
