@@ -1,6 +1,6 @@
 {
     "name": "n8n-nodes-ailayoffs",
-    "version": "0.1.1",
+    "version": "0.1.2",
     "description": "AI Layoffs for n8n: trigger on daily US WARN notices (43 states + DC) and worldwide job cuts, look up any company by domain or ticker, or pull full CSV/API feeds via the $99/mo Data Pass.",
     "license": "MIT",
     "homepage": "https://ailayoffs.org/integrations",

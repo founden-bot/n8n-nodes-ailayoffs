@@ -6,6 +6,32 @@
 		"Sales",
 		"Data & Storage"
 	],
+	"alias": [
+		"Layoffs",
+		"Layoff Tracker",
+		"Layoff News",
+		"Job Cuts",
+		"Job Losses",
+		"Redundancies",
+		"Downsizing",
+		"Workforce Reduction",
+		"Restructuring",
+		"WARN Notice",
+		"WARN Act",
+		"Plant Closing",
+		"Facility Closure",
+		"Company Data",
+		"Company Lookup",
+		"Enrichment",
+		"Sales Intelligence",
+		"Sales Trigger",
+		"Buying Signal",
+		"Recruiting",
+		"Talent Sourcing",
+		"Outplacement",
+		"Labor Market",
+		"Job Market Data"
+	],
 	"resources": {
 		"credentialDocumentation": [
 			{
