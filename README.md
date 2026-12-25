@@ -90,3 +90,10 @@ npx @ailayoffs/warn-cli search "california"
 # Full 2025+ all-employer US WARN CSV (Data Pass: $99/mo at https://ailayoffs.org/pricing#pro-plans)
 AILAYOFFS_API_KEY=your_key npx @ailayoffs/warn-cli export-warn --state CA,NY --min-jobs 50 > warn.csv
 ```
+
+## B2B Sales, RevOps & Clay Signal Feed Template
+
+For B2B sales leaders, RevOps teams, and outbound agencies routing domain-matched US WARN filings and verified AI-replacement restructurings into Clay, HubSpot, Salesforce, or Slack:
+
+- Ready-to-import workflow JSON: [`examples/n8n-revops-layoff-signals.json`](examples/n8n-revops-layoff-signals.json) (polls `GET https://ailayoffs.org/api/v1/revops-feed?window=recent-30d&has_domain=true&min_jobs=50`, deduplicates on `signal_id`, classifies the outbound play, and forwards to a Clay Webhook or CRM node).
+- Interactive signal explorer, target-account matcher, free 25-row Clay CSV sample, and self-serve Stripe Data Pass ($99/mo Individual or $249/mo 5-Seat Team): https://ailayoffs.org/data/revops
