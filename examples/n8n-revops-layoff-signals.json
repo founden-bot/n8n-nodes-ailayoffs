@@ -1,0 +1,258 @@
+{
+  "name": "B2B RevOps: Pull Daily Restructuring & AI-Replacement Signals into Clay, HubSpot, or Slack",
+  "nodes": [
+    {
+      "id": "overview",
+      "name": "Overview",
+      "type": "n8n-nodes-base.stickyNote",
+      "typeVersion": 1,
+      "position": [
+        -80,
+        -400
+      ],
+      "parameters": {
+        "width": 580,
+        "height": 540,
+        "content": "## B2B RevOps & Outbound: Daily Restructuring and AI-Replacement Signals\n\n**Who it is for:** B2B SaaS sales leaders, RevOps teams, and outbound agencies using corporate restructurings, site closures, and AI-replacement announcements to time Q1 outreach, spot shifting vendor budgets, or flag at-risk accounts.\n\n**What it does:** Every weekday morning at 08:00, polls `GET https://ailayoffs.org/api/v1/revops-feed?window=recent-30d&has_domain=true&min_jobs=50`, deduplicates on stable `signal_id`, classifies the outbound play (`ai_replacement`, `site_closure`, `warn_mass_layoff`, `corporate_restructuring`), and sends each domain-matched record to your Clay Webhook table (or Slack / HubSpot).\n\n### Setup\n1. Get a free 30-day API key (or instant $99/mo CSV & API Data Pass) at https://ailayoffs.org/data/revops\n2. Create a **Header Auth** credential: Name `Authorization`, Value `Bearer YOUR_KEY`.\n3. Paste your Clay table Webhook URL (or swap for a HubSpot / Salesforce / Slack node) in **Send to Clay Webhook**.\n4. Adjust `signal_type`, `industry`, or `min_jobs` in **Configure signal filters**."
+      }
+    },
+    {
+      "id": "trigger",
+      "name": "Every weekday at 08:00",
+      "type": "n8n-nodes-base.scheduleTrigger",
+      "typeVersion": 1.2,
+      "position": [
+        0,
+        260
+      ],
+      "parameters": {
+        "rule": {
+          "interval": [
+            {
+              "field": "cronExpression",
+              "expression": "0 8 * * 1-5"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "filters",
+      "name": "Configure signal filters",
+      "type": "n8n-nodes-base.set",
+      "typeVersion": 3.4,
+      "position": [
+        240,
+        260
+      ],
+      "parameters": {
+        "mode": "manual",
+        "assignments": {
+          "assignments": [
+            {
+              "id": "f1",
+              "name": "window",
+              "value": "recent-30d",
+              "type": "string"
+            },
+            {
+              "id": "f2",
+              "name": "min_jobs",
+              "value": 50,
+              "type": "number"
+            },
+            {
+              "id": "f3",
+              "name": "has_domain",
+              "value": "true",
+              "type": "string"
+            },
+            {
+              "id": "f4",
+              "name": "clay_webhook_url",
+              "value": "https://api.clay.com/v3/sources/webhook/YOUR-WEBHOOK-ID",
+              "type": "string"
+            }
+          ]
+        },
+        "options": {}
+      }
+    },
+    {
+      "id": "fetch",
+      "name": "Pull RevOps Signal Feed",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [
+        480,
+        260
+      ],
+      "parameters": {
+        "url": "https://ailayoffs.org/api/v1/revops-feed",
+        "authentication": "genericCredentialType",
+        "genericAuthType": "httpHeaderAuth",
+        "sendQuery": true,
+        "queryParameters": {
+          "parameters": [
+            {
+              "name": "window",
+              "value": "={{ $json.window }}"
+            },
+            {
+              "name": "min_jobs",
+              "value": "={{ $json.min_jobs }}"
+            },
+            {
+              "name": "has_domain",
+              "value": "={{ $json.has_domain }}"
+            },
+            {
+              "name": "limit",
+              "value": "200"
+            }
+          ]
+        },
+        "options": {}
+      },
+      "credentials": {
+        "httpHeaderAuth": {
+          "name": "AI Layoffs API key"
+        }
+      }
+    },
+    {
+      "id": "split",
+      "name": "One item per signal",
+      "type": "n8n-nodes-base.splitOut",
+      "typeVersion": 1,
+      "position": [
+        720,
+        260
+      ],
+      "parameters": {
+        "fieldToSplitOut": "signals",
+        "options": {}
+      }
+    },
+    {
+      "id": "dedupe",
+      "name": "Skip signals already seen",
+      "type": "n8n-nodes-base.removeDuplicates",
+      "typeVersion": 2,
+      "position": [
+        960,
+        260
+      ],
+      "parameters": {
+        "operation": "removeItemsSeenInPreviousExecutions",
+        "logic": "removeItemsWithAlreadySeenKeyValues",
+        "dedupeValue": "={{ $json.signal_id }}",
+        "options": {}
+      }
+    },
+    {
+      "id": "format",
+      "name": "Classify outbound play",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        1200,
+        260
+      ],
+      "parameters": {
+        "mode": "runOnceForEachItem",
+        "jsCode": "// Format one verified RevOps restructuring / AI-replacement signal for Clay, CRM, or Slack.\nconst s = $json;\nconst fmt = (n) => Number(n).toLocaleString('en-US');\nconst workers = s.workers_affected != null ? `${fmt(s.workers_affected)} workers` : 'headcount not stated';\nconst domainTag = s.company_domain ? ` (${s.company_domain})` : '';\nconst tickerTag = s.ticker ? ` [${s.ticker}]` : '';\nconst dateLine = s.effective_date ? `Effective ${s.effective_date}` : (s.filed_date ? `Filed ${s.filed_date}` : `Recorded ${s.recorded_date}`);\nconst play = s.signal_type === 'ai_replacement'\n  ? 'Budget shift / AI-automation play'\n  : s.signal_type === 'site_closure'\n    ? 'Site closure / vendor churn & displacement play'\n    : 'Account restructuring / renewal risk play';\n\nreturn {\n  json: {\n    ...s,\n    outbound_play: play,\n    slack_text: `*${s.company_name}*${domainTag}${tickerTag} - ${s.signal_type.replace(/_/g, ' ')} (${workers})\\n${dateLine} | ${s.industry || 'Industry not stated'}\\nPlay: ${play}\\n${s.summary || ''}\\nSource: ${s.source_url || s.page_url || 'https://ailayoffs.org/data/revops'}`,\n  },\n};"
+      }
+    },
+    {
+      "id": "webhook",
+      "name": "Send to Clay Webhook",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [
+        1440,
+        260
+      ],
+      "parameters": {
+        "method": "POST",
+        "url": "={{ $('Configure signal filters').first().json.clay_webhook_url }}",
+        "sendBody": true,
+        "specifyBody": "json",
+        "jsonBody": "={{ JSON.stringify($json) }}",
+        "options": {}
+      }
+    }
+  ],
+  "connections": {
+    "Every weekday at 08:00": {
+      "main": [
+        [
+          {
+            "node": "Configure signal filters",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Configure signal filters": {
+      "main": [
+        [
+          {
+            "node": "Pull RevOps Signal Feed",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Pull RevOps Signal Feed": {
+      "main": [
+        [
+          {
+            "node": "One item per signal",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "One item per signal": {
+      "main": [
+        [
+          {
+            "node": "Skip signals already seen",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Skip signals already seen": {
+      "main": [
+        [
+          {
+            "node": "Classify outbound play",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Classify outbound play": {
+      "main": [
+        [
+          {
+            "node": "Send to Clay Webhook",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "settings": {
+    "executionOrder": "v1"
+  },
+  "pinData": {}
+}
